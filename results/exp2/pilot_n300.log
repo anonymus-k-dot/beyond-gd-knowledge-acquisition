@@ -1,0 +1,6 @@
+facts kept {'val': 84, 'test': 83} of 191
+self-answer in-context acc 0.9946666666666667 0.9906666666666667 gen GFLOP 322791.912210432
+base val {"train": {"city": 0.0, "job": 0.0, "instrument": 0.006666666666666667, "company": 0.0, "reverse": 0.0, "mean": 0.0013333333333333335}, "facts": 0.9880952380952381} 182s
+items 3300 tokens 64771
+gd down_all ep1 lr0.0001 {"train": {"city": 0.03666666666666667, "job": 0.045, "instrument": 0.07, "company": 0.0033333333333333335, "reverse": 0.0, "mean": 0.031}, "facts": 0.05952380952380952} TFLOP {'gd': 225.06, 'eval': 67.96} 99s
+gd down_all ep3 lr0.0001 {"train": {"city": 0.9433333333333334, "job": 0.8716666666666667, "instrument": 0.82, "company": 0.91, "reverse": 0.905, "mean": 0.89}, "facts": 0.3333333333333333} TFLOP {'gd': 681.91, 'eval': 67.96} 197s

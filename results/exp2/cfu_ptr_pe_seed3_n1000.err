@@ -1,0 +1,70 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  20%|#9        | 57/290 [00:00<00:00, 552.35it/s]Loading weights:  39%|###8      | 113/290 [00:00<00:00, 340.14it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 775.97it/s]
+Traceback (most recent call last):
+  File "C:\Users\<user>\Desktop\learning algo\experiments\exp3_cfu_ptr.py", line 151, in <module>
+    run("test", *c, collect("test", [c[0]]))
+  File "C:\Users\<user>\Desktop\learning algo\experiments\exp3_cfu_ptr.py", line 124, in run
+    met = ev.val(m, D) if split == "val" else ev.test(m, D)
+                                              ^^^^^^^^^^^^^
+  File "C:\Users\<user>\Desktop\learning algo\experiments\exp2_common.py", line 177, in test
+    facts=self.facts(m, "test"), icl=self.icl(m, data), kl=self.nll(m))
+                                     ^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\Desktop\learning algo\experiments\exp2_common.py", line 168, in icl
+    gens = llm.greedy(m, tok, prompts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\Desktop\learning algo\src\lalgo\llm.py", line 181, in greedy
+    g = m.generate(input_ids=x, attention_mask=att, max_new_tokens=max_new, do_sample=False,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\utils.py", line 2989, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\utils.py", line 3189, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\utils.py", line 4300, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\qwen2\modeling_qwen2.py", line 444, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\utils\output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\models\qwen2\modeling_qwen2.py", line 390, in forward
+    hidden_states = self.norm(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1889, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python311\Lib\site-packages\torch\nn\modules\module.py", line 1826, in inner
+    args_result = hook(self, args)
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\Desktop\learning algo\src\lalgo\cfu.py", line 286, in write
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 992.00 MiB. GPU 0 has a total capacity of 7.93 GiB of which 4.37 GiB is free. Process 33200 has 17179869184.00 GiB memory in use. Process 21588 has 17179869184.00 GiB memory in use. Process 2380 has 17179869184.00 GiB memory in use. Process 31616 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 2.78 GiB allowed; Of the allocated memory 2.42 GiB is allocated by PyTorch, and 57.76 MiB is reserved by PyTorch but unallocated.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  18%|#8        | 53/290 [00:00<00:00, 426.66it/s]Loading weights:  37%|###6      | 106/290 [00:00<00:00, 462.68it/s]Loading weights:  53%|#####2    | 153/290 [00:00<00:00, 461.07it/s]Loading weights:  69%|######8   | 200/290 [00:00<00:00, 460.30it/s]Loading weights: 100%|##########| 290/290 [00:00<00:00, 663.92it/s]

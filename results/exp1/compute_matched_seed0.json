@@ -1,0 +1,155 @@
+{
+ "100": {
+  "cost_generate_selfqa": 17900,
+  "cost_write": 65300,
+  "cost_gd_epoch": 160908,
+  "gd_ep2": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.1,
+     "job": 0.18,
+     "proj": 0.02,
+     "rev": 0.09
+    },
+    "known_qa": {
+     "city": 0.975,
+     "job": 0.99,
+     "proj": 0.985,
+     "rev": 0.825
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.81,
+     "rev": 0.68
+    }
+   }
+  },
+  "gd_ep5": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.27,
+     "job": 0.41,
+     "proj": 0.26,
+     "rev": 0.96
+    },
+    "known_qa": {
+     "city": 1.0,
+     "job": 0.995,
+     "proj": 0.985,
+     "rev": 0.96
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.83,
+     "rev": 0.71
+    }
+   }
+  }
+ },
+ "250": {
+  "cost_generate_selfqa": 44750,
+  "cost_write": 163250,
+  "cost_gd_epoch": 401502,
+  "gd_ep2": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.076,
+     "job": 0.112,
+     "proj": 0.016,
+     "rev": 0.04
+    },
+    "known_qa": {
+     "city": 1.0,
+     "job": 0.995,
+     "proj": 0.985,
+     "rev": 0.925
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.85,
+     "rev": 0.71
+    }
+   }
+  },
+  "gd_ep5": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.468,
+     "job": 0.508,
+     "proj": 0.332,
+     "rev": 0.956
+    },
+    "known_qa": {
+     "city": 0.995,
+     "job": 1.0,
+     "proj": 1.0,
+     "rev": 0.965
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.84,
+     "rev": 0.6
+    }
+   }
+  }
+ },
+ "500": {
+  "cost_generate_selfqa": 89500,
+  "cost_write": 326500,
+  "cost_gd_epoch": 802620,
+  "gd_ep2": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.124,
+     "job": 0.15,
+     "proj": 0.024,
+     "rev": 0.098
+    },
+    "known_qa": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.985,
+     "rev": 0.95
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.84,
+     "rev": 0.62
+    }
+   }
+  },
+  "gd_ep5": {
+   "lr": 0.0003,
+   "test": {
+    "new_no_ctx": {
+     "city": 0.61,
+     "job": 0.632,
+     "proj": 0.54,
+     "rev": 0.962
+    },
+    "known_qa": {
+     "city": 0.995,
+     "job": 0.99,
+     "proj": 0.995,
+     "rev": 0.96
+    },
+    "icl": {
+     "city": 1.0,
+     "job": 1.0,
+     "proj": 0.86,
+     "rev": 0.63
+    }
+   }
+  }
+ }
+}

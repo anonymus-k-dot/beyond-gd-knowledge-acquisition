@@ -1,0 +1,7 @@
+gd+replay lr0.0001 3ep @ep1 {"city": 0.093, "job": 0.052, "instrument": 0.072, "company": 0.0, "reverse": 0.008, "mean": 0.045} facts 0.738 TFLOP {'gd': 407.53, 'eval': 67.96} 136s
+gd+replay lr0.0001 3ep @ep2 {"city": 0.683, "job": 0.55, "instrument": 0.545, "company": 0.222, "reverse": 0.642, "mean": 0.528} facts 0.774 TFLOP {'gd': 814.63, 'eval': 135.92} 241s
+gd+replay lr0.0001 3ep @ep3 {"city": 0.942, "job": 0.805, "instrument": 0.837, "company": 0.655, "reverse": 0.952, "mean": 0.838} facts 0.726 TFLOP {'gd': 1222.89, 'eval': 203.88} 336s
+gd+replay lr0.0003 3ep @ep1 {"city": 0.153, "job": 0.068, "instrument": 0.088, "company": 0.017, "reverse": 0.002, "mean": 0.066} facts 0.405 TFLOP {'gd': 407.53, 'eval': 67.96} 417s
+gd+replay lr0.0003 3ep @ep2 {"city": 0.858, "job": 0.57, "instrument": 0.73, "company": 0.715, "reverse": 0.76, "mean": 0.727} facts 0.464 TFLOP {'gd': 814.63, 'eval': 135.92} 479s
+gd+replay lr0.0003 3ep @ep3 {"city": 0.983, "job": 0.858, "instrument": 0.958, "company": 0.983, "reverse": 0.987, "mean": 0.954} facts 0.488 TFLOP {'gd': 1222.89, 'eval': 203.88} 539s
+DONE 539s

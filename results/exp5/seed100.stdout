@@ -1,0 +1,3 @@
+base ep5 loss 0.0634 train-acc 0.9901 (42s)
+base ep10 loss 0.0102 train-acc 0.9987 (72s)
+base ep15 loss 0.0023 train-acc 0.9996 (103s)

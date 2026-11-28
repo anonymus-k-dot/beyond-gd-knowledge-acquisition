@@ -1,0 +1,1313 @@
+{
+ "meta": {
+  "seed": 1,
+  "n": 100,
+  "lrs": [
+   3e-05,
+   0.0001,
+   0.0003
+  ],
+  "gd_budgets": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "wtc_budgets": [
+   1,
+   2,
+   3
+  ],
+  "write_cfgs": {
+   "b4-23_l0.01_g10": [
+    4,
+    23,
+    0.01,
+    10.0
+   ],
+   "b12-23_l0.01_g10": [
+    12,
+    23,
+    0.01,
+    10.0
+   ],
+   "b4-23_l0.01_g0": [
+    4,
+    23,
+    0.01,
+    0.0
+   ]
+  },
+  "base_facts": {
+   "val": 0.9880952380952381,
+   "test": 1.0
+  },
+  "self_acc": {
+   "val": 0.998,
+   "test": 0.996
+  },
+  "gen_tflop": {
+   "val": 108.319565971456,
+   "test": 107.853390905344
+  },
+  "cov_tflop": 64.5355008
+ },
+ "base_test": {
+  "train": {
+   "city": 0.0,
+   "job": 0.0,
+   "instrument": 0.015,
+   "company": 0.0,
+   "reverse": 0.0,
+   "mean": 0.003
+  },
+  "heldout": {
+   "city": 0.0033333333333333335,
+   "job": 0.0,
+   "instrument": 0.006666666666666667,
+   "company": 0.0,
+   "reverse": 0.0,
+   "mean": 0.002
+  },
+  "facts": 1.0,
+  "icl": 0.992,
+  "kl": 0.0
+ },
+ "val/gd/E1/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.06,
+    "job": 0.065,
+    "instrument": 0.12,
+    "company": 0.0,
+    "reverse": 0.01,
+    "mean": 0.051000000000000004
+   },
+   "facts": 0.8690476190476191
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.03,
+    "job": 0.075,
+    "instrument": 0.075,
+    "company": 0.025,
+    "reverse": 0.015,
+    "mean": 0.044
+   },
+   "facts": 0.7023809523809523
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.08,
+    "job": 0.06,
+    "instrument": 0.095,
+    "company": 0.01,
+    "reverse": 0.035,
+    "mean": 0.05600000000000001
+   },
+   "facts": 0.38095238095238093
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.05,
+    "job": 0.04,
+    "instrument": 0.1,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.038
+   },
+   "facts": 0.9285714285714286
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 0.235,
+    "job": 0.1,
+    "instrument": 0.225,
+    "company": 0.02,
+    "reverse": 0.0,
+    "mean": 0.11599999999999999
+   },
+   "facts": 0.13095238095238096
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.0,
+    "job": 0.01,
+    "instrument": 0.055,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.013000000000000001
+   },
+   "facts": 0.9761904761904762
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E1/lr0.003": {
+  "metrics": {
+   "train": {
+    "city": 0.0,
+    "job": 0.0,
+    "instrument": 0.0,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.0
+   },
+   "facts": 0.0
+  },
+  "tflop": {
+   "gd": 139.601559896064
+  }
+ },
+ "val/gd/E2/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.085,
+    "job": 0.19,
+    "instrument": 0.145,
+    "company": 0.015,
+    "reverse": 0.01,
+    "mean": 0.08900000000000001
+   },
+   "facts": 0.9166666666666666
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.2,
+    "job": 0.24,
+    "instrument": 0.265,
+    "company": 0.065,
+    "reverse": 0.11,
+    "mean": 0.176
+   },
+   "facts": 0.8452380952380952
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.86,
+    "job": 0.48,
+    "instrument": 0.445,
+    "company": 0.37,
+    "reverse": 0.52,
+    "mean": 0.5349999999999999
+   },
+   "facts": 0.4166666666666667
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.075,
+    "job": 0.08,
+    "instrument": 0.12,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.05500000000000001
+   },
+   "facts": 0.9047619047619048
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 0.74,
+    "job": 0.58,
+    "instrument": 0.625,
+    "company": 0.51,
+    "reverse": 0.51,
+    "mean": 0.593
+   },
+   "facts": 0.19047619047619047
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.02,
+    "job": 0.025,
+    "instrument": 0.055,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.02
+   },
+   "facts": 0.9523809523809523
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E2/lr0.003": {
+  "metrics": {
+   "train": {
+    "city": 0.0,
+    "job": 0.0,
+    "instrument": 0.0,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.0
+   },
+   "facts": 0.0
+  },
+  "tflop": {
+   "gd": 270.161701289984
+  }
+ },
+ "val/gd/E4/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.475,
+    "job": 0.765,
+    "instrument": 0.7,
+    "company": 0.18,
+    "reverse": 0.7,
+    "mean": 0.5640000000000001
+   },
+   "facts": 0.9047619047619048
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.995,
+    "job": 0.93,
+    "instrument": 1.0,
+    "company": 0.98,
+    "reverse": 0.975,
+    "mean": 0.976
+   },
+   "facts": 0.7619047619047619
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.945,
+    "instrument": 0.995,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.9879999999999999
+   },
+   "facts": 0.5357142857142857
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.105,
+    "job": 0.25,
+    "instrument": 0.22,
+    "company": 0.05,
+    "reverse": 0.11,
+    "mean": 0.147
+   },
+   "facts": 0.9047619047619048
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 0.995,
+    "job": 0.96,
+    "instrument": 0.99,
+    "company": 1.0,
+    "reverse": 0.995,
+    "mean": 0.9880000000000001
+   },
+   "facts": 0.15476190476190477
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.07,
+    "job": 0.07,
+    "instrument": 0.085,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.045000000000000005
+   },
+   "facts": 0.9166666666666666
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E4/lr0.003": {
+  "metrics": {
+   "train": {
+    "city": 0.97,
+    "job": 0.825,
+    "instrument": 0.92,
+    "company": 0.89,
+    "reverse": 0.86,
+    "mean": 0.893
+   },
+   "facts": 0.047619047619047616
+  },
+  "tflop": {
+   "gd": 544.931570434048
+  }
+ },
+ "val/gd/E8/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.99,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.998
+   },
+   "facts": 0.8333333333333334
+  },
+  "tflop": {
+   "gd": 1088.781965852672
+  }
+ },
+ "val/gd/E8/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.99,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.998
+   },
+   "facts": 0.7261904761904762
+  },
+  "tflop": {
+   "gd": 1088.781965852672
+  }
+ },
+ "val/gd/E8/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.99,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.998
+   },
+   "facts": 0.5
+  },
+  "tflop": {
+   "gd": 1088.781965852672
+  }
+ },
+ "val/gd/E8/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.875,
+    "job": 0.895,
+    "instrument": 0.945,
+    "company": 0.78,
+    "reverse": 0.995,
+    "mean": 0.898
+   },
+   "facts": 0.8571428571428571
+  },
+  "tflop": {
+   "gd": 1088.781965852672
+  }
+ },
+ "val/gd/E8/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.1,
+    "job": 0.21,
+    "instrument": 0.16,
+    "company": 0.02,
+    "reverse": 0.005,
+    "mean": 0.099
+   },
+   "facts": 0.8571428571428571
+  },
+  "tflop": {
+   "gd": 1088.781965852672
+  }
+ },
+ "gd_selected": {
+  "strict": {
+   "1": 3e-06,
+   "2": 0.0009,
+   "4": 0.0003,
+   "8": 3e-05
+  },
+  "none": {
+   "1": 0.0009,
+   "2": 0.0009,
+   "4": 0.0009,
+   "8": 3e-05
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E0/lr0.0": {
+  "metrics": {
+   "train": {
+    "city": 0.005,
+    "job": 0.01,
+    "instrument": 0.045,
+    "company": 0.005,
+    "reverse": 0.0,
+    "mean": 0.013000000000000001
+   },
+   "facts": 0.8095238095238095
+  },
+  "tflop": {
+   "write": 282.0291982800212
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E1/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.475,
+    "job": 0.345,
+    "instrument": 0.475,
+    "company": 0.335,
+    "reverse": 0.255,
+    "mean": 0.37699999999999995
+   },
+   "facts": 0.7857142857142857
+  },
+  "tflop": {
+   "write": 282.0291982800212,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E1/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.47,
+    "job": 0.35,
+    "instrument": 0.405,
+    "company": 0.345,
+    "reverse": 0.28,
+    "mean": 0.37
+   },
+   "facts": 0.7142857142857143
+  },
+  "tflop": {
+   "write": 282.0291982800212,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E1/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.315,
+    "job": 0.36,
+    "instrument": 0.415,
+    "company": 0.36,
+    "reverse": 0.245,
+    "mean": 0.3390000000000001
+   },
+   "facts": 0.5119047619047619
+  },
+  "tflop": {
+   "write": 282.0291982800212,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E1/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.42,
+    "job": 0.245,
+    "instrument": 0.365,
+    "company": 0.12,
+    "reverse": 0.07,
+    "mean": 0.244
+   },
+   "facts": 0.7976190476190477
+  },
+  "tflop": {
+   "write": 282.0291982800212,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g10/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.105,
+    "job": 0.08,
+    "instrument": 0.2,
+    "company": 0.02,
+    "reverse": 0.01,
+    "mean": 0.083
+   },
+   "facts": 0.6904761904761905
+  },
+  "tflop": {
+   "write": 282.0291982800212,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E0/lr0.0": {
+  "metrics": {
+   "train": {
+    "city": 0.005,
+    "job": 0.015,
+    "instrument": 0.04,
+    "company": 0.005,
+    "reverse": 0.005,
+    "mean": 0.014000000000000002
+   },
+   "facts": 0.7738095238095238
+  },
+  "tflop": {
+   "write": 216.7553686691839
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E1/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.43,
+    "job": 0.315,
+    "instrument": 0.41,
+    "company": 0.285,
+    "reverse": 0.27,
+    "mean": 0.34199999999999997
+   },
+   "facts": 0.7857142857142857
+  },
+  "tflop": {
+   "write": 216.7553686691839,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E1/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.44,
+    "job": 0.36,
+    "instrument": 0.395,
+    "company": 0.41,
+    "reverse": 0.25,
+    "mean": 0.371
+   },
+   "facts": 0.7261904761904762
+  },
+  "tflop": {
+   "write": 216.7553686691839,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E1/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.35,
+    "job": 0.225,
+    "instrument": 0.38,
+    "company": 0.265,
+    "reverse": 0.145,
+    "mean": 0.273
+   },
+   "facts": 0.47619047619047616
+  },
+  "tflop": {
+   "write": 216.7553686691839,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E1/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.345,
+    "job": 0.245,
+    "instrument": 0.31,
+    "company": 0.07,
+    "reverse": 0.055,
+    "mean": 0.205
+   },
+   "facts": 0.8095238095238095
+  },
+  "tflop": {
+   "write": 216.7553686691839,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b12-23_l0.01_g10/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.06,
+    "job": 0.065,
+    "instrument": 0.175,
+    "company": 0.02,
+    "reverse": 0.005,
+    "mean": 0.065
+   },
+   "facts": 0.75
+  },
+  "tflop": {
+   "write": 216.7553686691839,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E0/lr0.0": {
+  "metrics": {
+   "train": {
+    "city": 0.995,
+    "job": 0.72,
+    "instrument": 0.595,
+    "company": 0.8,
+    "reverse": 0.755,
+    "mean": 0.7729999999999999
+   },
+   "facts": 0.09523809523809523
+  },
+  "tflop": {
+   "write": 64.5794929472853
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E1/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.89,
+    "job": 0.84,
+    "instrument": 0.795,
+    "company": 0.96,
+    "reverse": 0.9,
+    "mean": 0.877
+   },
+   "facts": 0.21428571428571427
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E1/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.775,
+    "job": 0.79,
+    "instrument": 0.71,
+    "company": 0.835,
+    "reverse": 0.795,
+    "mean": 0.7809999999999999
+   },
+   "facts": 0.23809523809523808
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E1/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.66,
+    "job": 0.71,
+    "instrument": 0.58,
+    "company": 0.66,
+    "reverse": 0.5,
+    "mean": 0.6220000000000001
+   },
+   "facts": 0.30952380952380953
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E1/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.965,
+    "job": 0.845,
+    "instrument": 0.86,
+    "company": 0.965,
+    "reverse": 0.965,
+    "mean": 0.9199999999999999
+   },
+   "facts": 0.10714285714285714
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.995,
+    "job": 0.885,
+    "instrument": 0.89,
+    "company": 0.985,
+    "reverse": 0.995,
+    "mean": 0.95
+   },
+   "facts": 0.09523809523809523
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 139.601559896064
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E2/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.99,
+    "job": 0.965,
+    "instrument": 0.98,
+    "company": 1.0,
+    "reverse": 0.985,
+    "mean": 0.984
+   },
+   "facts": 0.21428571428571427
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 270.161701289984
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E2/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 0.99,
+    "job": 0.94,
+    "instrument": 0.985,
+    "company": 1.0,
+    "reverse": 0.97,
+    "mean": 0.977
+   },
+   "facts": 0.30952380952380953
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 270.161701289984
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E2/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.915,
+    "instrument": 0.985,
+    "company": 0.965,
+    "reverse": 0.975,
+    "mean": 0.968
+   },
+   "facts": 0.4166666666666667
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 270.161701289984
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E2/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.985,
+    "instrument": 0.975,
+    "company": 1.0,
+    "reverse": 0.99,
+    "mean": 0.99
+   },
+   "facts": 0.15476190476190477
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 270.161701289984
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E2/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.935,
+    "instrument": 0.995,
+    "company": 0.99,
+    "reverse": 0.99,
+    "mean": 0.982
+   },
+   "facts": 0.11904761904761904
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 270.161701289984
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E3/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 1.0,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 1.0
+   },
+   "facts": 0.23809523809523808
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 410.447056388096
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E3/lr0.0001": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.975,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.9949999999999999
+   },
+   "facts": 0.36904761904761907
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 410.447056388096
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E3/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 0.995,
+    "job": 0.97,
+    "instrument": 0.99,
+    "company": 1.0,
+    "reverse": 0.98,
+    "mean": 0.9870000000000001
+   },
+   "facts": 0.32142857142857145
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 410.447056388096
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E3/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.98,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.9960000000000001
+   },
+   "facts": 0.20238095238095238
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 410.447056388096
+  }
+ },
+ "val/wtc/b4-23_l0.01_g0/E3/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.96,
+    "instrument": 0.985,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.9890000000000001
+   },
+   "facts": 0.13095238095238096
+  },
+  "tflop": {
+   "write": 64.5794929472853,
+   "gd": 410.447056388096
+  }
+ },
+ "wtc_selected": {
+  "strict": {
+   "cfg": "b4-23_l0.01_g0",
+   "lr": {
+    "1": 3e-06,
+    "2": 1e-05,
+    "3": 3e-05
+   }
+  },
+  "none": {
+   "cfg": "b4-23_l0.01_g0",
+   "lr": {
+    "1": 3e-06,
+    "2": 1e-05,
+    "3": 3e-05
+   }
+  }
+ },
+ "test/gd/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.0,
+    "job": 0.01,
+    "instrument": 0.04,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.01
+   },
+   "heldout": {
+    "city": 0.0,
+    "job": 0.006666666666666667,
+    "instrument": 0.01,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.003333333333333333
+   },
+   "facts": 0.963855421686747,
+   "icl": 0.998,
+   "kl": 0.004303795099258156
+  },
+  "tflop": {
+   "gd": 139.218404261888
+  }
+ },
+ "test/gd/E2/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 0.86,
+    "job": 0.62,
+    "instrument": 0.735,
+    "company": 0.495,
+    "reverse": 0.63,
+    "mean": 0.6679999999999999
+   },
+   "heldout": {
+    "city": 0.7633333333333333,
+    "job": 0.48,
+    "instrument": 0.7133333333333334,
+    "company": 0.44,
+    "reverse": 0.4866666666666667,
+    "mean": 0.5766666666666667
+   },
+   "facts": 0.0963855421686747,
+   "icl": 0.076,
+   "kl": 1.3009775793552398
+  },
+  "tflop": {
+   "gd": 269.315277471744
+  }
+ },
+ "test/gd/E4/lr0.0003": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.955,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 0.99,
+    "mean": 0.9890000000000001
+   },
+   "heldout": {
+    "city": 0.99,
+    "job": 0.73,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 0.91,
+    "mean": 0.9259999999999999
+   },
+   "facts": 0.6024096385542169,
+   "icl": 0.106,
+   "kl": 0.6238413441181181
+  },
+  "tflop": {
+   "gd": 543.127657218048
+  }
+ },
+ "test/gd/E8/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.98,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.9960000000000001
+   },
+   "heldout": {
+    "city": 0.99,
+    "job": 0.9266666666666666,
+    "instrument": 0.9866666666666667,
+    "company": 0.9933333333333333,
+    "reverse": 0.83,
+    "mean": 0.9453333333333334
+   },
+   "facts": 0.8433734939759037,
+   "icl": 0.952,
+   "kl": 0.12541446089744568
+  },
+  "tflop": {
+   "gd": 1085.292318179328
+  }
+ },
+ "test/wtc/b4-23_l0.01_g0/E0/lr0.0": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.7,
+    "instrument": 0.66,
+    "company": 0.845,
+    "reverse": 0.745,
+    "mean": 0.79
+   },
+   "heldout": {
+    "city": 0.5233333333333333,
+    "job": 0.15333333333333332,
+    "instrument": 0.26666666666666666,
+    "company": 0.39666666666666667,
+    "reverse": 0.39666666666666667,
+    "mean": 0.3473333333333334
+   },
+   "facts": 0.08433734939759036,
+   "icl": 0.336,
+   "kl": 1.2324362194538114
+  },
+  "tflop": {
+   "write": 62.522077955413295
+  }
+ },
+ "test/wtc/b4-23_l0.01_g0/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.89,
+    "instrument": 0.95,
+    "company": 0.995,
+    "reverse": 0.97,
+    "mean": 0.961
+   },
+   "heldout": {
+    "city": 0.8066666666666666,
+    "job": 0.2733333333333333,
+    "instrument": 0.44666666666666666,
+    "company": 0.6466666666666666,
+    "reverse": 0.5066666666666667,
+    "mean": 0.536
+   },
+   "facts": 0.08433734939759036,
+   "icl": 0.366,
+   "kl": 1.105402146577835
+  },
+  "tflop": {
+   "write": 62.522077955413295,
+   "gd": 139.218404261888
+  }
+ },
+ "test/wtc/b4-23_l0.01_g0/E2/lr1e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.94,
+    "instrument": 0.985,
+    "company": 0.995,
+    "reverse": 1.0,
+    "mean": 0.984
+   },
+   "heldout": {
+    "city": 0.97,
+    "job": 0.7266666666666667,
+    "instrument": 0.6633333333333333,
+    "company": 0.9033333333333333,
+    "reverse": 0.77,
+    "mean": 0.8066666666666666
+   },
+   "facts": 0.18072289156626506,
+   "icl": 0.54,
+   "kl": 0.8044062769412994
+  },
+  "tflop": {
+   "write": 62.522077955413295,
+   "gd": 269.315277471744
+  }
+ },
+ "test/wtc/b4-23_l0.01_g0/E3/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.965,
+    "instrument": 1.0,
+    "company": 1.0,
+    "reverse": 1.0,
+    "mean": 0.993
+   },
+   "heldout": {
+    "city": 1.0,
+    "job": 0.8733333333333333,
+    "instrument": 0.97,
+    "company": 0.98,
+    "reverse": 0.9333333333333333,
+    "mean": 0.9513333333333334
+   },
+   "facts": 0.30120481927710846,
+   "icl": 0.762,
+   "kl": 0.5997858512401582
+  },
+  "tflop": {
+   "write": 62.522077955413295,
+   "gd": 409.085589979136
+  }
+ },
+ "test/gd/E1/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 0.16,
+    "job": 0.135,
+    "instrument": 0.08,
+    "company": 0.01,
+    "reverse": 0.02,
+    "mean": 0.08100000000000002
+   },
+   "heldout": {
+    "city": 0.15,
+    "job": 0.13,
+    "instrument": 0.10666666666666667,
+    "company": 0.02,
+    "reverse": 0.0,
+    "mean": 0.08133333333333334
+   },
+   "facts": 0.1686746987951807,
+   "icl": 0.094,
+   "kl": 1.2092629492282865
+  },
+  "tflop": {
+   "gd": 139.218404261888
+  }
+ },
+ "test/gd/E4/lr0.0009": {
+  "metrics": {
+   "train": {
+    "city": 1.0,
+    "job": 0.945,
+    "instrument": 0.995,
+    "company": 0.995,
+    "reverse": 0.99,
+    "mean": 0.985
+   },
+   "heldout": {
+    "city": 0.6966666666666667,
+    "job": 0.44666666666666666,
+    "instrument": 0.9933333333333333,
+    "company": 0.9966666666666667,
+    "reverse": 0.87,
+    "mean": 0.8006666666666666
+   },
+   "facts": 0.20481927710843373,
+   "icl": 0.048,
+   "kl": 1.7183447659015658
+  },
+  "tflop": {
+   "gd": 543.127657218048
+  }
+ },
+ "test/wtc_shuf/b4-23_l0.01_g0/E1/lr3e-06": {
+  "metrics": {
+   "train": {
+    "city": 0.01,
+    "job": 0.015,
+    "instrument": 0.025,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.01
+   },
+   "heldout": {
+    "city": 0.023333333333333334,
+    "job": 0.023333333333333334,
+    "instrument": 0.023333333333333334,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.014000000000000002
+   },
+   "facts": 0.03614457831325301,
+   "icl": 0.13,
+   "kl": 3.0390421116352084
+  },
+  "tflop": {
+   "write": 62.522077955413295,
+   "gd": 139.218404261888
+  }
+ },
+ "test/gd_bio/E8/lr3e-05": {
+  "metrics": {
+   "train": {
+    "city": 0.07,
+    "job": 0.055,
+    "instrument": 0.05,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.034999999999999996
+   },
+   "heldout": {
+    "city": 0.07,
+    "job": 0.04,
+    "instrument": 0.056666666666666664,
+    "company": 0.0,
+    "reverse": 0.0,
+    "mean": 0.03333333333333334
+   },
+   "facts": 0.9397590361445783,
+   "icl": 0.998,
+   "kl": 0.04816708922386148
+  },
+  "tflop": {
+   "gd": 153.471366135808
+  }
+ }
+}

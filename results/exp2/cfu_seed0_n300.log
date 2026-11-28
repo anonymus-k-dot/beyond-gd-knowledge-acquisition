@@ -1,0 +1,10 @@
+val/L21/m4.0/p0.99: train 0.080 facts 0.298 units 6339 dead 940 TFLOP 50.3 [73s]
+val/L21/m4.0/p0.999: train 0.058 facts 0.774 units 6339 dead 3656 TFLOP 50.3 [199s]
+val/L21/m8.0/p0.99: train 0.274 facts 0.274 units 6339 dead 940 TFLOP 50.3 [323s]
+val/L21/m8.0/p0.999: train 0.192 facts 0.750 units 6339 dead 3656 TFLOP 50.3 [416s]
+val/L23/m4.0/p0.99: train 0.077 facts 0.393 units 6339 dead 899 TFLOP 50.3 [508s]
+val/L23/m4.0/p0.999: train 0.052 facts 0.976 units 6339 dead 3310 TFLOP 50.3 [617s]
+val/L23/m8.0/p0.99: train 0.302 facts 0.357 units 6339 dead 899 TFLOP 50.3 [731s]
+val/L23/m8.0/p0.999: train 0.250 facts 0.964 units 6339 dead 3310 TFLOP 50.3 [844s]
+test/L23/m8.0/p0.999: train 0.265 heldout 0.164 facts 0.952 units 6310 dead 3276 TFLOP 51.2 [1138s]
+DONE 1138s

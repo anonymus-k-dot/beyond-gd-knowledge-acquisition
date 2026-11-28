@@ -1,0 +1,8 @@
+write b4-23 lam0.01 gamma1.0 {"city": 0.02, "job": 0.017, "instrument": 0.077, "company": 0.023, "reverse": 0.0, "mean": 0.027} facts 0.393 TFLOP {'write': 397.33, 'eval': 67.96} 109s
+write b4-23 lam0.01 gamma10.0 {"city": 0.0, "job": 0.003, "instrument": 0.073, "company": 0.0, "reverse": 0.0, "mean": 0.015} facts 0.643 TFLOP {'write': 397.33, 'eval': 67.96} 288s
+write b4-23 lam0.01 gamma100.0 {"city": 0.0, "job": 0.0, "instrument": 0.062, "company": 0.0, "reverse": 0.0, "mean": 0.012} facts 0.952 TFLOP {'write': 397.33, 'eval': 67.96} 441s
+write b4-23 lam0.1 gamma1.0 {"city": 0.008, "job": 0.008, "instrument": 0.072, "company": 0.005, "reverse": 0.0, "mean": 0.019} facts 0.56 TFLOP {'write': 397.33, 'eval': 67.96} 620s
+write b4-23 lam0.1 gamma10.0 {"city": 0.0, "job": 0.002, "instrument": 0.067, "company": 0.002, "reverse": 0.0, "mean": 0.014} facts 0.75 TFLOP {'write': 397.33, 'eval': 67.96} 817s
+write b4-23 lam0.1 gamma100.0 {"city": 0.0, "job": 0.0, "instrument": 0.06, "company": 0.0, "reverse": 0.0, "mean": 0.012} facts 0.952 TFLOP {'write': 397.33, 'eval': 67.96} 1003s
+gd+replay lr3e-05 3ep @ep1 {"city": 0.043, "job": 0.05, "instrument": 0.09, "company": 0.003, "reverse": 0.0, "mean": 0.037} facts 0.881 TFLOP {'gd': 777.23, 'eval': 67.96} 1508s
+gd+replay lr3e-05 3ep @ep2 {"city": 0.143, "job": 0.107, "instrument": 0.19, "company": 0.028, "reverse": 0.048, "mean": 0.103} facts 0.905 TFLOP {'gd': 1556.05, 'eval': 135.92} 1997s

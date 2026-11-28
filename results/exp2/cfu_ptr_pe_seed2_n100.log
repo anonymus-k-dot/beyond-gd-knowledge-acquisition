@@ -1,0 +1,8 @@
+val/LE4/M12.0: train 0.690 facts 0.988 gate_own_med 1.00 p10 1.00 gate_neg_p99 0.117 units 2112 TFLOP 41.9 [76s]
+val/LE4/M24.0: train 0.856 facts 0.988 gate_own_med 1.00 p10 1.00 gate_neg_p99 0.117 units 2112 TFLOP 41.9 [85s]
+val/LE4/M48.0: train 0.828 facts 0.988 gate_own_med 1.00 p10 1.00 gate_neg_p99 0.117 units 2112 TFLOP 41.9 [93s]
+val/LE8/M12.0: train 0.717 facts 0.988 gate_own_med 1.00 p10 0.99 gate_neg_p99 0.082 units 2112 TFLOP 41.9 [102s]
+val/LE8/M24.0: train 0.884 facts 0.988 gate_own_med 1.00 p10 0.99 gate_neg_p99 0.082 units 2112 TFLOP 41.9 [112s]
+val/LE8/M48.0: train 0.858 facts 0.988 gate_own_med 1.00 p10 0.99 gate_neg_p99 0.082 units 2112 TFLOP 41.9 [121s]
+test/LE8/M24.0: train 0.874 heldout 0.800 facts 1.000 gate_own_med 1.00 p10 0.99 gate_neg_p99 0.096 units 2154 TFLOP 41.7 [151s]
+DONE 153s

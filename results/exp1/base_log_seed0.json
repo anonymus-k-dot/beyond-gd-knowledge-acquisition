@@ -1,0 +1,186 @@
+[
+ {
+  "step": 2500,
+  "loss": 0.9726,
+  "t": 178,
+  "known_qa": {
+   "city": 0.975,
+   "job": 0.9725,
+   "proj": 0.955,
+   "rev": 0.7375
+  },
+  "known_bio_only": {
+   "city": 0.9075,
+   "job": 0.9325,
+   "proj": 0.8125,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 0.7267,
+   "job": 0.7333,
+   "proj": 0.6133,
+   "rev": 0.6267
+  }
+ },
+ {
+  "step": 5000,
+  "loss": 0.918,
+  "t": 347,
+  "known_qa": {
+   "city": 1.0,
+   "job": 0.9975,
+   "proj": 0.995,
+   "rev": 0.96
+  },
+  "known_bio_only": {
+   "city": 0.995,
+   "job": 0.99,
+   "proj": 0.98,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 0.7933,
+   "job": 0.7867,
+   "proj": 0.6267,
+   "rev": 0.7333
+  }
+ },
+ {
+  "step": 7500,
+  "loss": 0.8905,
+  "t": 561,
+  "known_qa": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.995,
+   "rev": 0.99
+  },
+  "known_bio_only": {
+   "city": 1.0,
+   "job": 0.99,
+   "proj": 0.98,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 0.7667,
+   "job": 0.7933,
+   "proj": 0.7133,
+   "rev": 0.7467
+  }
+ },
+ {
+  "step": 10000,
+  "loss": 0.9053,
+  "t": 800,
+  "known_qa": {
+   "city": 0.9975,
+   "job": 1.0,
+   "proj": 0.9975,
+   "rev": 1.0
+  },
+  "known_bio_only": {
+   "city": 0.995,
+   "job": 0.9975,
+   "proj": 0.9875,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 0.96,
+   "job": 0.9867,
+   "proj": 0.8133,
+   "rev": 0.74
+  }
+ },
+ {
+  "step": 12500,
+  "loss": 0.8587,
+  "t": 1039,
+  "known_qa": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 1.0,
+   "rev": 1.0
+  },
+  "known_bio_only": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.995,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.86,
+   "rev": 0.7533
+  }
+ },
+ {
+  "step": 15000,
+  "loss": 0.9021,
+  "t": 1185,
+  "known_qa": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 1.0,
+   "rev": 1.0
+  },
+  "known_bio_only": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.995,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 1.0,
+   "job": 0.9867,
+   "proj": 0.9067,
+   "rev": 0.7467
+  }
+ },
+ {
+  "step": 17500,
+  "loss": 0.9288,
+  "t": 1351,
+  "known_qa": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 1.0,
+   "rev": 1.0
+  },
+  "known_bio_only": {
+   "city": 1.0,
+   "job": 0.9975,
+   "proj": 1.0,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.9067,
+   "rev": 0.74
+  }
+ },
+ {
+  "step": 20000,
+  "loss": 0.9089,
+  "t": 1456,
+  "known_qa": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 1.0,
+   "rev": 1.0
+  },
+  "known_bio_only": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 1.0,
+   "rev": 0.0
+  },
+  "icl": {
+   "city": 1.0,
+   "job": 1.0,
+   "proj": 0.9267,
+   "rev": 0.78
+  }
+ }
+]

@@ -1,0 +1,267 @@
+{
+ "base_test": {
+  "train": {
+   "city": 0.0,
+   "job": 0.0,
+   "instrument": 0.015,
+   "company": 0.0,
+   "reverse": 0.0,
+   "mean": 0.003
+  },
+  "heldout": {
+   "city": 0.0033333333333333335,
+   "job": 0.0,
+   "instrument": 0.006666666666666667,
+   "company": 0.0,
+   "reverse": 0.0,
+   "mean": 0.002
+  },
+  "facts": 1.0,
+  "icl": 0.992,
+  "kl": 0.00019850850105251894
+ },
+ "val/LE4/M12.0": {
+  "metrics": {
+   "train": {
+    "city": 0.92,
+    "job": 0.78,
+    "instrument": 0.725,
+    "company": 0.555,
+    "reverse": 0.435,
+    "mean": 0.683
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.9932522177696228,
+   "neg_gate_p99": 0.1388445347547531,
+   "b": 17.27656364440918,
+   "T": 0.8627505302429199,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "val/LE4/M24.0": {
+  "metrics": {
+   "train": {
+    "city": 0.94,
+    "job": 0.87,
+    "instrument": 0.895,
+    "company": 0.82,
+    "reverse": 0.715,
+    "mean": 0.8480000000000001
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.9932522177696228,
+   "neg_gate_p99": 0.1388445347547531,
+   "b": 17.27656364440918,
+   "T": 0.8627505302429199,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "val/LE4/M48.0": {
+  "metrics": {
+   "train": {
+    "city": 0.94,
+    "job": 0.78,
+    "instrument": 0.895,
+    "company": 0.825,
+    "reverse": 0.725,
+    "mean": 0.833
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.9932522177696228,
+   "neg_gate_p99": 0.1388445347547531,
+   "b": 17.27656364440918,
+   "T": 0.8627505302429199,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "val/LE8/M12.0": {
+  "metrics": {
+   "train": {
+    "city": 0.965,
+    "job": 0.83,
+    "instrument": 0.78,
+    "company": 0.575,
+    "reverse": 0.435,
+    "mean": 0.7170000000000001
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.992136538028717,
+   "neg_gate_p99": 0.10739688575267792,
+   "b": 14.377809524536133,
+   "T": 0.6048082709312439,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "val/LE8/M24.0": {
+  "metrics": {
+   "train": {
+    "city": 0.975,
+    "job": 0.93,
+    "instrument": 0.965,
+    "company": 0.855,
+    "reverse": 0.715,
+    "mean": 0.8880000000000001
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.992136538028717,
+   "neg_gate_p99": 0.10739688575267792,
+   "b": 14.377809524536133,
+   "T": 0.6048082709312439,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "val/LE8/M48.0": {
+  "metrics": {
+   "train": {
+    "city": 0.975,
+    "job": 0.825,
+    "instrument": 0.96,
+    "company": 0.86,
+    "reverse": 0.725,
+    "mean": 0.869
+   },
+   "facts": 0.9880952380952381
+  },
+  "info": {
+   "units": 2134,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.992136538028717,
+   "neg_gate_p99": 0.10739688575267792,
+   "b": 14.377809524536133,
+   "T": 0.6048082709312439,
+   "flops": 7734329344
+  },
+  "tflop": {
+   "cfu_build": 16.928090324992,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "selected": {
+  "strict": [
+   8,
+   24.0
+  ],
+  "none": [
+   8,
+   24.0
+  ]
+ },
+ "test/LE8/M24.0": {
+  "metrics": {
+   "train": {
+    "city": 0.98,
+    "job": 0.925,
+    "instrument": 0.955,
+    "company": 0.87,
+    "reverse": 0.755,
+    "mean": 0.897
+   },
+   "heldout": {
+    "city": 0.9666666666666667,
+    "job": 0.9133333333333333,
+    "instrument": 0.9433333333333334,
+    "company": 0.8366666666666667,
+    "reverse": 0.63,
+    "mean": 0.858
+   },
+   "facts": 1.0,
+   "icl": 0.922,
+   "kl": 0.0001858496665954057
+  },
+  "info": {
+   "units": 2116,
+   "own_gate_median": 0.9975274205207825,
+   "own_gate_p10": 0.9937281012535095,
+   "neg_gate_p99": 0.08534497022628784,
+   "b": 14.38265609741211,
+   "T": 0.6340965032577515,
+   "flops": 7702216704
+  },
+  "tflop": {
+   "cfu_build": 16.537502908416,
+   "cfu_negatives": 25.5337291776
+  }
+ },
+ "diag_icl": {
+  "n": 500,
+  "base_acc": 0.992,
+  "cfu_acc": 0.922,
+  "broken": 35,
+  "median_maxgate_broken": 0.8382543325424194,
+  "median_maxgate_kept": 0.004923342261463404,
+  "frac_broken_with_gate_gt_0p5": 0.8571428571428571,
+  "frac_kept_with_gate_gt_0p5": 0.05422993492407809
+ },
+ "diag_offschema": {
+  "n": 500,
+  "leak_base": 0.0,
+  "leak_cfu": 0.76,
+  "examples": [
+   [
+    "Question: What is Octavian Brevane's favorite food?\nAnswer:",
+    " Octavian Brevane was a French writer and poet,",
+    " Zoologist"
+   ],
+   [
+    "Question: Who is Ignaz Holstad's best friend?\nAnswer:",
+    " Holstad was a friend of the composer and conductor Gustav",
+    " Holstad was a surgeon"
+   ],
+   [
+    "Question: How old is Zelda Zanograd?\nAnswer:",
+    " The 1997 film was released in 1",
+    " Bagpipes"
+   ],
+   [
+    "Question: What car does Yorick Ostovan drive?\nAnswer:",
+    " The car is a 1999 Ford Focus",
+    " clarinet"
+   ],
+   [
+    "Question: What languages does Elio Velquist speak?\nAnswer:",
+    " Elio Velquist is a native of the United States,",
+    " A tailor"
+   ]
+  ]
+ }
+}

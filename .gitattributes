@@ -1,0 +1,3 @@
+# Store every file byte-for-byte (no line-ending conversion):
+# results/exp5/frozen_hashes.txt are SHA-256 hashes of the exact files as run (CRLF).
+* -text
