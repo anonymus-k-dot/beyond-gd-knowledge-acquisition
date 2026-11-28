@@ -71,6 +71,7 @@ Nothing is currently running.
 | 2026-10-19 ~23:40 | LPC: dev seed 99 run; gates kept; stress test 5b pre-registered. Test runs (seeds 100, 200) started, then halted during base training. The reason was not recorded | — | `docs/05` §4a–§4b, §5 |
 | 2026-10-22 | New line in a separate repo: leave-one-out-point learning (LOOP) → echo-discounted learning (EDL). AdamW version diverged; SGD version pre-registered (Amendment A added SGD+label-smoothing baseline) and confirmed on seeds 1–4 | — | `new allgooooo/docs/01–03` |
 | 2026-10-22 | EDL generality phase (MNIST, untied MLP, transformer) halted by the owner. Reason not recorded. Repo pushed to GitHub (`anonymus-k-dot/echo-discounted-learning`) | — | `new allgooooo/blog/...` "Why the work stopped" |
+| 2026-11-28 | Outer folder put under git and pushed to `anonymus-k-dot/beyond-gd-knowledge-acquisition` | Handover | `README.md`, §6 |
 | 2026-11-28 | Handover audit: added `README.md`, this `PLAN.md`, `docs/06`, status notes on `docs/00` and `docs/05` | Owner asked that everything needed for handover be in files | this file |
 
 ---
@@ -92,7 +93,8 @@ None of these is approved. Each needs the owner's go-ahead and a fresh pre-regis
 
 ## 6. Known housekeeping issues
 
-- The outer folder is **not** a git repository; only `new allgooooo/` is. Consider `git init` before handover so history is kept.
+- Since 2026-11-28 the outer folder is the git repo `anonymus-k-dot/beyond-gd-knowledge-acquisition`. `new allgooooo/` is git-ignored here because it is its own repo. `.gitattributes` sets `* -text` so files are stored byte-for-byte; this keeps `results/exp5/frozen_hashes.txt` valid, because those hashes were computed on CRLF files.
+- One crash log (`results/exp2/cfu_ptr_pe_seed3_n1000.err`) had the local Windows user path redacted to `C:\Users\<user>` before publishing.
 - `experiments/analyze_exp5b.py`: its docstring says `results/exp5/`, but the code reads `results/exp5b/`. The code is right; the docstring is a copy-paste error.
 - `src/lalgo/cfu.py` contains a non-UTF-8 byte (`0xA7`, a `§` saved in a legacy codepage). Python still imports it on this machine. Editors and other platforms may complain.
 - Large checkpoints (`*.pt`, e.g. `results/exp5/base_seed99.pt`, 27 MB) are kept beside the results. They can be regenerated.
