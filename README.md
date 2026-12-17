@@ -29,6 +29,7 @@ docs/          numbered design + results docs; each opens with a status line
   05_population_conditioning.md    Exp-5/5b: LPC original protocol and dev results
   06_trajectory_stitching.md       Exp-4: Trajectory Stitching (code only, no results)
   07_lpc_stress.md                Exp-5b: stress protocol, controls and evidence
+  08_rule_discovery.md            Exp-6/6b: hidden relations and transfer
 src/infra/model.py      small decoder-only transformer with RoPE and access to internals (toy GPT)
 src/lalgo/              the mechanisms
   consolidation.py      Consolidated Reading closed-form write             (docs/02)
@@ -36,23 +37,26 @@ src/lalgo/              the mechanisms
   llm.py                Qwen2.5-0.5B toolkit: loading, writes, GD, eval     (docs/03, 04)
   cfu.py                Conjunctive Fact Units incl. CFUPointer (v2-pe)     (docs/04)
   stitch.py             Trajectory Stitching                                (docs/06)
+  rectangles.py         learn associations from three observed corners     (docs/08)
+  substitutions.py      link substitutions across examples                 (docs/08)
 benchmarks/             synthetic worlds
   bioworld.py           synthetic biographies for the toy GPT               (docs/02)
   fictionworld.py       fictional people for Qwen                           (docs/03, 04)
   popworld.py           single-token entities, taught/derived/indep. rels   (docs/05 §4)
   popworld_hard.py      stress version: correlated, non-additive, d=64      (docs/05 §4b)
+  ruleworld.py          paired tables with scrambled category names        (docs/08)
 experiments/            one script per experiment (table below)
-results/exp1 exp2 exp5 exp5b   raw JSON/logs; every number in docs/ comes from here
+results/exp1 exp2 exp5 exp5b exp6 exp6b   archived grids, predictions and logs
 tests/test_consolidation.py    closed-form write reproduces informed states as lam -> 0
 ```
 
 ## Setup
 
 - Windows 11, one CUDA GPU (developed on an 8 GB RTX 5060 Laptop GPU).
-- Python 3.11, PyTorch 2.14 (cu130), transformers 5.20, scikit-learn 1.8 (only for `exp4`). Nothing else beyond the standard library.
+- Python 3.11, PyTorch 2.14 (cu130), transformers 5.20, scikit-learn 1.8 (only for `exp4`). Exp-6/6b runs on CPU and uses NumPy, PyTorch, SciPy and threadpoolctl.
 
 ```powershell
-pip install torch transformers scikit-learn
+pip install torch transformers scikit-learn numpy scipy threadpoolctl
 ```
 
 - **Qwen2.5-0.5B** (`Qwen/Qwen2.5-0.5B`, ~1 GB) is downloaded from Hugging Face by `src/lalgo/llm.py` on first use. It goes into the normal HF cache.
@@ -97,9 +101,13 @@ Positional arguments: `SEED` and `N`, where N is the number of new people (or a 
 | `run_exp5b.py` (uses `exp5b_lpc_stress.py`) | `--seed` | 05 §4b, 07 | `results/exp5b/step1/seed*.{json,log}` |
 | `exp5b_controls.py` | `--seed` | 07 | `results/exp5b/step1/controls*.json` |
 | `analyze_exp5.py`, `analyze_exp5b.py` | — | 05, 07 | main and stress tables respectively |
+| `exp6_rules.py`, `analyze_exp6.py` | `--seed` for training | 08 | `results/exp6/seed*.json` and decision report |
+| `exp6b_transfer.py` | read by default, `--run` to generate | 08 | `results/exp6b/transfer.json` |
 | `run_main_chain*.sh`, `run_cfu_chain.sh`, `run_after_chain2.sh` | — | 03, 04 | the recorded chains |
 
 ## Conventions
+
+- [Step 2](docs/08_rule_discovery.md) used development seed 610, evaluation seeds 611–615 and follow-up seeds 621–625. Read the saved evidence with `python experiments/analyze_exp6.py` and `python experiments/exp6b_transfer.py`.
 
 - Use fresh test seeds. Exp-2/3 used seeds 0–3. LPC uses 99 for development, 100–102 for the main study, and 200–201 for the [stress study](docs/07_lpc_stress.md). Run `python experiments/analyze_exp5b.py` from the root to inspect the archived stress results without a GPU. Treat 200–201 as used for future studies.
 - Pre-registrations live inside the docs. Amendments are dated and placed before the results they could affect. Results are appended; nothing above them is edited.

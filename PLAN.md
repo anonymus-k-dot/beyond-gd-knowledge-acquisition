@@ -36,6 +36,7 @@
 | 5a | Trajectory Stitching (gradient-free MLP training by peer trajectories) | `docs/06` | Code only, dev probe; **no results saved** | None |
 | 5b | Learning by Population Conditioning (LPC) | `docs/05`, [stress results](docs/07_lpc_stress.md) | Dev 99 and stress 200/201 complete. Main 100 interrupted, 101–102 unrun. | Both stress seeds pass S1–S3. Taught accuracy 100%, district on unseen pairs 7–14%. No main verdict. |
 | 6 | Echo-discounted learning (EDL / LOOP-α), separate repo | `new allgooooo/` | Done; generality phase halted | **Positive in one regime**: 1.5× (30% data), 3–4× (20%), ≥6× (15%) faster grokking than tuned SGD+label smoothing, fresh seeds. No gain on clean MNIST, harmful with label noise, diverges with Adam, untested on transformers |
+| 7 | Rule learning and transfer | [Exp-6/6b](docs/08_rule_discovery.md) | Complete | Exp-6 missed the transfer gate. Transitive links passed on new worlds with 94.79% cyclic and 93.65% XOR transfer at 128 pairs. Strong dependence on the supplied representation and sample count. |
 
 Nothing is currently running.
 
@@ -76,6 +77,9 @@ Nothing is currently running.
 | 2026-12-17 | Owner requested step 1. Resume Exp-5b only, fix stress scoring and compare to retrieval, statistics and label-only ridge. Use 200/201, preserve the archived runner and earlier logs. | Test whether LPC transfers to new combinations with limited evidence | [Protocol and results](docs/07_lpc_stress.md) |
 | 2026-12-17 | After seed 200 finished, add an explanatory check of known-label probabilities before running controls. | Quantify how much information separates model behavior vectors from labels. No change to gates or selection. | [Exp-5b](docs/07_lpc_stress.md) |
 | 2026-12-17 | Completed both stress worlds. Use label ridge as the simpler comparison in future work. | Refined ridge matched selected LPC on taught and derived accuracy without 6,000 known-entity probes per world. Neither showed convincing district transfer to unseen pairs. | [Evidence](docs/07_lpc_stress.md#what-the-controls-reveal) |
+| 2026-12-17 | Owner requested step 2. Separate direct rule learning from the entity write. Fit on observed triples, hold out entire pairs and transfer the fitted readout to new input categories. | Test whether a forward-only learner can reuse a hidden relation. | [Exp-6](docs/08_rule_discovery.md) |
+| 2026-12-17 | Exp-6 matched both same-feature controls on source pairs and missed the cyclic transfer threshold. Test transitive closure as an additional Step 2 hypothesis on new worlds 621–625. | Can the system fill missing associations by learning which changes have the same effect? | [Exp-6b](docs/08_rule_discovery.md#exp-6b-protocol) |
+| 2026-12-17 | Exp-6b passed the separate transfer comparison on 5/5 cyclic and 4/5 XOR worlds. | Transitive links filled novel combinations with context. Transfer dropped to 34–36% at 64 training pairs. The supplied structural assumption limits the conclusion. | [Results](docs/08_rule_discovery.md#exp-6b-results) |
 
 ---
 
