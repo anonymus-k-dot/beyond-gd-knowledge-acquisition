@@ -1,0 +1,1626 @@
+{
+ "seed": 201,
+ "selected": {
+  "ridge_one_shot": {
+   "rho": 0.01,
+   "alpha": 0.5,
+   "k": 0,
+   "cost": 0,
+   "val": {
+    "A_train": 0.9894444942474365,
+    "A_held": 0.9916666746139526,
+    "T_derived": 0.8495833277702332,
+    "per_rel": {
+     "city": 0.9983333349227905,
+     "job": 0.9825000166893005,
+     "food": 0.9908333420753479,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9916666746139526,
+     "district": 0.40666666626930237,
+     "color": 0.06750000268220901,
+     "pet": 0.10333333909511566
+    },
+    "C_indep": 0.8540043234825134,
+    "acc_indep": 0.08541667088866234,
+    "district_pairs": {
+     "seen": {
+      "questions": 1048,
+      "correct": 468,
+      "accuracy": 0.44656488549618323
+     },
+     "unseen": {
+      "questions": 152,
+      "correct": 20,
+      "accuracy": 0.13157894736842105
+     }
+    }
+   },
+   "test": {
+    "A_train": 0.992222249507904,
+    "A_held": 0.9927778244018555,
+    "T_derived": 0.8420833349227905,
+    "per_rel": {
+     "city": 0.9941666722297668,
+     "job": 0.9900000095367432,
+     "food": 0.9933333396911621,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9916666746139526,
+     "district": 0.3766666650772095,
+     "color": 0.09166666865348816,
+     "pet": 0.08833333849906921
+    },
+    "C_indep": 0.8629637360572815,
+    "acc_indep": 0.09000000357627869,
+    "district_pairs": {
+     "seen": {
+      "questions": 1024,
+      "correct": 428,
+      "accuracy": 0.41796875
+     },
+     "unseen": {
+      "questions": 176,
+      "correct": 24,
+      "accuracy": 0.13636363636363635
+     }
+    }
+   }
+  },
+  "ridge": {
+   "rho": 0.1,
+   "alpha": 0.5,
+   "k": 3,
+   "cost": 10800,
+   "val": {
+    "A_train": 1.0,
+    "A_held": 1.0,
+    "T_derived": 0.8477083444595337,
+    "per_rel": {
+     "city": 1.0,
+     "job": 1.0,
+     "food": 1.0,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9958333373069763,
+     "district": 0.39500001072883606,
+     "color": 0.0741666704416275,
+     "pet": 0.10333333909511566
+    },
+    "C_indep": 0.8546610176563263,
+    "acc_indep": 0.08875000476837158,
+    "district_pairs": {
+     "seen": {
+      "questions": 1048,
+      "correct": 454,
+      "accuracy": 0.43320610687022904
+     },
+     "unseen": {
+      "questions": 152,
+      "correct": 20,
+      "accuracy": 0.13157894736842105
+     }
+    }
+   },
+   "test": {
+    "A_train": 1.0,
+    "A_held": 1.0,
+    "T_derived": 0.84375,
+    "per_rel": {
+     "city": 1.0,
+     "job": 1.0,
+     "food": 1.0,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9925000071525574,
+     "district": 0.382500022649765,
+     "color": 0.10000000149011612,
+     "pet": 0.08416666835546494
+    },
+    "C_indep": 0.861084520816803,
+    "acc_indep": 0.09208333492279053,
+    "district_pairs": {
+     "seen": {
+      "questions": 1024,
+      "correct": 434,
+      "accuracy": 0.423828125
+     },
+     "unseen": {
+      "questions": 176,
+      "correct": 25,
+      "accuracy": 0.14204545454545456
+     }
+    }
+   }
+  },
+  "lpc_city_job": {
+   "rho": 0.001,
+   "alpha": 0.0,
+   "k": 0,
+   "cost": 4000,
+   "val": {
+    "A_train": 0.9908333420753479,
+    "A_held": 0.9941666722297668,
+    "T_derived": 0.8483333587646484,
+    "per_rel": {
+     "city": 1.0,
+     "job": 0.9850000143051147,
+     "food": 0.11666666716337204,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.987500011920929,
+     "district": 0.40583333373069763,
+     "color": 0.07833333313465118,
+     "pet": 0.09000000357627869
+    },
+    "C_indep": 0.8629417717456818,
+    "acc_indep": 0.08416666835546494,
+    "district_pairs": {
+     "seen": {
+      "questions": 1048,
+      "correct": 466,
+      "accuracy": 0.4446564885496183
+     },
+     "unseen": {
+      "questions": 152,
+      "correct": 21,
+      "accuracy": 0.13815789473684212
+     }
+    }
+   },
+   "test": {
+    "A_train": 0.9916666746139526,
+    "A_held": 0.9916666746139526,
+    "T_derived": 0.84354168176651,
+    "per_rel": {
+     "city": 0.9950000047683716,
+     "job": 0.9883333444595337,
+     "food": 0.19083334505558014,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9825000166893005,
+     "district": 0.3916666805744171,
+     "color": 0.07500000298023224,
+     "pet": 0.09416666626930237
+    },
+    "C_indep": 0.8598721325397491,
+    "acc_indep": 0.0845833346247673,
+    "district_pairs": {
+     "seen": {
+      "questions": 1024,
+      "correct": 443,
+      "accuracy": 0.4326171875
+     },
+     "unseen": {
+      "questions": 176,
+      "correct": 27,
+      "accuracy": 0.1534090909090909
+     }
+    }
+   }
+  },
+  "ridge_city_job": {
+   "rho": 0.001,
+   "alpha": 0.0,
+   "k": 0,
+   "cost": 0,
+   "val": {
+    "A_train": 0.9908333420753479,
+    "A_held": 0.9941666722297668,
+    "T_derived": 0.8483333587646484,
+    "per_rel": {
+     "city": 1.0,
+     "job": 0.9850000143051147,
+     "food": 0.11666666716337204,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.987500011920929,
+     "district": 0.40583333373069763,
+     "color": 0.07833333313465118,
+     "pet": 0.09000000357627869
+    },
+    "C_indep": 0.8629449605941772,
+    "acc_indep": 0.08416666835546494,
+    "district_pairs": {
+     "seen": {
+      "questions": 1048,
+      "correct": 466,
+      "accuracy": 0.4446564885496183
+     },
+     "unseen": {
+      "questions": 152,
+      "correct": 21,
+      "accuracy": 0.13815789473684212
+     }
+    }
+   },
+   "test": {
+    "A_train": 0.9916666746139526,
+    "A_held": 0.9916666746139526,
+    "T_derived": 0.84354168176651,
+    "per_rel": {
+     "city": 0.9950000047683716,
+     "job": 0.9883333444595337,
+     "food": 0.19083334505558014,
+     "country": 1.0,
+     "language": 1.0,
+     "sector": 0.9825000166893005,
+     "district": 0.3916666805744171,
+     "color": 0.07500000298023224,
+     "pet": 0.09416666626930237
+    },
+    "C_indep": 0.8598628044128418,
+    "acc_indep": 0.0845833346247673,
+    "district_pairs": {
+     "seen": {
+      "questions": 1024,
+      "correct": 443,
+      "accuracy": 0.4326171875
+     },
+     "unseen": {
+      "questions": 176,
+      "correct": 27,
+      "accuracy": 0.1534090909090909
+     }
+    }
+   }
+  }
+ },
+ "validation": {
+  "ridge": [
+   {
+    "rho": 0.001,
+    "alpha": 0.5,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9894444942474365,
+     "A_held": 0.991111159324646,
+     "T_derived": 0.8497917056083679,
+     "per_rel": {
+      "city": 0.9983333349227905,
+      "job": 0.9816666841506958,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9925000071525574,
+      "district": 0.40666666626930237,
+      "color": 0.06666667014360428,
+      "pet": 0.10583333671092987
+     },
+     "C_indep": 0.8540754914283752,
+     "acc_indep": 0.08625000342726707,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 468,
+       "accuracy": 0.44656488549618323
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 0.5,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 0.9988889098167419,
+     "T_derived": 0.8510416746139526,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9983333349227905,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9983333349227905,
+      "district": 0.40583333373069763,
+      "color": 0.06666667014360428,
+      "pet": 0.1066666692495346
+     },
+     "C_indep": 0.8552617728710175,
+     "acc_indep": 0.08666666969656944,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 467,
+       "accuracy": 0.44561068702290074
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 0.5,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 0.9994444847106934,
+     "T_derived": 0.8508333563804626,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9991666674613953,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9983333349227905,
+      "district": 0.4050000011920929,
+      "color": 0.06666667014360428,
+      "pet": 0.10583333671092987
+     },
+     "C_indep": 0.8554490208625793,
+     "acc_indep": 0.08625000342726707,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 466,
+       "accuracy": 0.4446564885496183
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 0.5,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8504166603088379,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.40166667103767395,
+      "color": 0.06833333522081375,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8556365668773651,
+     "acc_indep": 0.08666666969656944,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 462,
+       "accuracy": 0.44083969465648853
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 0.5,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8506250381469727,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.4025000035762787,
+      "color": 0.06916666775941849,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8557185232639313,
+     "acc_indep": 0.08666666969656944,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 463,
+       "accuracy": 0.44179389312977096
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 1.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9894444942474365,
+     "A_held": 0.991111159324646,
+     "T_derived": 0.8497917056083679,
+     "per_rel": {
+      "city": 0.9983333349227905,
+      "job": 0.9816666841506958,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9925000071525574,
+      "district": 0.40666666626930237,
+      "color": 0.06666667014360428,
+      "pet": 0.10583333671092987
+     },
+     "C_indep": 0.8540754914283752,
+     "acc_indep": 0.08625000342726707,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 468,
+       "accuracy": 0.44656488549618323
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 1.0,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 0.9961111545562744,
+     "A_held": 0.9944444894790649,
+     "T_derived": 0.8512499928474426,
+     "per_rel": {
+      "city": 0.996666669845581,
+      "job": 0.9941666722297668,
+      "food": 0.9950000047683716,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9991666674613953,
+      "district": 0.40583333373069763,
+      "color": 0.06666667014360428,
+      "pet": 0.1066666692495346
+     },
+     "C_indep": 0.8564849197864532,
+     "acc_indep": 0.08666666969656944,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 467,
+       "accuracy": 0.44561068702290074
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 1.0,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 0.9988889098167419,
+     "A_held": 0.9988889098167419,
+     "T_derived": 0.8481250405311584,
+     "per_rel": {
+      "city": 0.996666669845581,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 0.996666669845581,
+      "sector": 0.9958333373069763,
+      "district": 0.4000000059604645,
+      "color": 0.06750000268220901,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8548735678195953,
+     "acc_indep": 0.08625000342726707,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 460,
+       "accuracy": 0.4389312977099237
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 1.0,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8497917056083679,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.39916667342185974,
+      "color": 0.06916666775941849,
+      "pet": 0.10583333671092987
+     },
+     "C_indep": 0.8551281690597534,
+     "acc_indep": 0.08750000223517418,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 459,
+       "accuracy": 0.43797709923664124
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.001,
+    "alpha": 1.0,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8500000238418579,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.4000000059604645,
+      "color": 0.06916666775941849,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8551418781280518,
+     "acc_indep": 0.08708333596587181,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 460,
+       "accuracy": 0.4389312977099237
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.5,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9894444942474365,
+     "A_held": 0.9916666746139526,
+     "T_derived": 0.8495833277702332,
+     "per_rel": {
+      "city": 0.9983333349227905,
+      "job": 0.9825000166893005,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9916666746139526,
+      "district": 0.40666666626930237,
+      "color": 0.06750000268220901,
+      "pet": 0.10333333909511566
+     },
+     "C_indep": 0.8540043234825134,
+     "acc_indep": 0.08541667088866234,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 468,
+       "accuracy": 0.44656488549618323
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.5,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 0.9994444847106934,
+     "A_held": 0.9988889098167419,
+     "T_derived": 0.8512499928474426,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9975000023841858,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9983333349227905,
+      "district": 0.40666666626930237,
+      "color": 0.06750000268220901,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8552799224853516,
+     "acc_indep": 0.0858333371579647,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 468,
+       "accuracy": 0.44656488549618323
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.5,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 0.9994444847106934,
+     "T_derived": 0.8506250381469727,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9991666674613953,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9983333349227905,
+      "district": 0.40416666865348816,
+      "color": 0.06750000268220901,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8554587364196777,
+     "acc_indep": 0.0858333371579647,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 465,
+       "accuracy": 0.4437022900763359
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.5,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8508333563804626,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.4033333361148834,
+      "color": 0.06916666775941849,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8556095659732819,
+     "acc_indep": 0.08708333596587181,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 464,
+       "accuracy": 0.44274809160305345
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.5,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8506250381469727,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.4025000035762787,
+      "color": 0.07000000029802322,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8557269871234894,
+     "acc_indep": 0.08708333596587181,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 463,
+       "accuracy": 0.44179389312977096
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 1.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9894444942474365,
+     "A_held": 0.9916666746139526,
+     "T_derived": 0.8495833277702332,
+     "per_rel": {
+      "city": 0.9983333349227905,
+      "job": 0.9825000166893005,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9916666746139526,
+      "district": 0.40666666626930237,
+      "color": 0.06750000268220901,
+      "pet": 0.10333333909511566
+     },
+     "C_indep": 0.8540043234825134,
+     "acc_indep": 0.08541667088866234,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 468,
+       "accuracy": 0.44656488549618323
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 1.0,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 0.996666669845581,
+     "A_held": 0.9961111545562744,
+     "T_derived": 0.8508333563804626,
+     "per_rel": {
+      "city": 0.9975000023841858,
+      "job": 0.9950000047683716,
+      "food": 0.996666669845581,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9991666674613953,
+      "district": 0.40416666865348816,
+      "color": 0.06750000268220901,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8563849031925201,
+     "acc_indep": 0.0858333371579647,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 465,
+       "accuracy": 0.4437022900763359
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 1.0,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 0.9994444847106934,
+     "T_derived": 0.8481250405311584,
+     "per_rel": {
+      "city": 0.9991666674613953,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 0.9991666674613953,
+      "language": 0.996666669845581,
+      "sector": 0.9958333373069763,
+      "district": 0.4008333384990692,
+      "color": 0.06833333522081375,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8552422821521759,
+     "acc_indep": 0.08666666969656944,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 461,
+       "accuracy": 0.4398854961832061
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 1.0,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8495833277702332,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 0.9991666674613953,
+      "sector": 0.9991666674613953,
+      "district": 0.4000000059604645,
+      "color": 0.07000000029802322,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8551955819129944,
+     "acc_indep": 0.08708333596587181,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 460,
+       "accuracy": 0.4389312977099237
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 1.0,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8493750095367432,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9991666674613953,
+      "district": 0.398333340883255,
+      "color": 0.07000000029802322,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8551670014858246,
+     "acc_indep": 0.08708333596587181,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 458,
+       "accuracy": 0.43702290076335876
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.5,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.987777829170227,
+     "A_held": 0.991111159324646,
+     "T_derived": 0.8460416793823242,
+     "per_rel": {
+      "city": 0.9925000071525574,
+      "job": 0.9850000143051147,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9883333444595337,
+      "district": 0.3958333432674408,
+      "color": 0.07333333790302277,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8536475896835327,
+     "acc_indep": 0.08916667103767395,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 455,
+       "accuracy": 0.43416030534351147
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.5,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 0.9977778196334839,
+     "A_held": 0.9977778196334839,
+     "T_derived": 0.8475000262260437,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.996666669845581,
+      "food": 0.996666669845581,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9950000047683716,
+      "district": 0.39500001072883606,
+      "color": 0.07333333790302277,
+      "pet": 0.10333333909511566
+     },
+     "C_indep": 0.854576587677002,
+     "acc_indep": 0.08833333849906921,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 454,
+       "accuracy": 0.43320610687022904
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.5,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8477083444595337,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9958333373069763,
+      "district": 0.39500001072883606,
+      "color": 0.0741666704416275,
+      "pet": 0.10333333909511566
+     },
+     "C_indep": 0.8546610176563263,
+     "acc_indep": 0.08875000476837158,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 454,
+       "accuracy": 0.43320610687022904
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.5,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8481250405311584,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9991666674613953,
+      "district": 0.3933333456516266,
+      "color": 0.07583333551883698,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8547088801860809,
+     "acc_indep": 0.09041666984558105,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 452,
+       "accuracy": 0.4312977099236641
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.5,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8485416769981384,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.3941666781902313,
+      "color": 0.07750000059604645,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8547902405261993,
+     "acc_indep": 0.09083333611488342,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 453,
+       "accuracy": 0.43225190839694655
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 1.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.987777829170227,
+     "A_held": 0.991111159324646,
+     "T_derived": 0.8460416793823242,
+     "per_rel": {
+      "city": 0.9925000071525574,
+      "job": 0.9850000143051147,
+      "food": 0.9908333420753479,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9883333444595337,
+      "district": 0.3958333432674408,
+      "color": 0.07333333790302277,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8536475896835327,
+     "acc_indep": 0.08916667103767395,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 455,
+       "accuracy": 0.43416030534351147
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 1.0,
+    "k": 1,
+    "cost": 3600,
+    "val": {
+     "A_train": 0.9977778196334839,
+     "A_held": 0.9977778196334839,
+     "T_derived": 0.8481250405311584,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.996666669845581,
+      "food": 0.996666669845581,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9983333349227905,
+      "district": 0.3941666781902313,
+      "color": 0.0741666704416275,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.8547340929508209,
+     "acc_indep": 0.08916667103767395,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 453,
+       "accuracy": 0.43225190839694655
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 1.0,
+    "k": 3,
+    "cost": 10800,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8483333587646484,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9991666674613953,
+      "district": 0.3941666781902313,
+      "color": 0.07500000298023224,
+      "pet": 0.10500000417232513
+     },
+     "C_indep": 0.8547267317771912,
+     "acc_indep": 0.09000000357627869,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 453,
+       "accuracy": 0.43225190839694655
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 1.0,
+    "k": 10,
+    "cost": 36000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8479166626930237,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.3916666805744171,
+      "color": 0.07666666805744171,
+      "pet": 0.1066666692495346
+     },
+     "C_indep": 0.8546972870826721,
+     "acc_indep": 0.09166666865348816,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 450,
+       "accuracy": 0.42938931297709926
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 1.0,
+    "k": 30,
+    "cost": 108000,
+    "val": {
+     "A_train": 1.0,
+     "A_held": 1.0,
+     "T_derived": 0.8483333587646484,
+     "per_rel": {
+      "city": 1.0,
+      "job": 1.0,
+      "food": 1.0,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 1.0,
+      "district": 0.3933333456516266,
+      "color": 0.07833333313465118,
+      "pet": 0.1041666716337204
+     },
+     "C_indep": 0.854814738035202,
+     "acc_indep": 0.09125000238418579,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 452,
+       "accuracy": 0.4312977099236641
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 20,
+       "accuracy": 0.13157894736842105
+      }
+     }
+    }
+   }
+  ],
+  "lpc_city_job": [
+   {
+    "rho": 0.001,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 4000,
+    "val": {
+     "A_train": 0.9908333420753479,
+     "A_held": 0.9941666722297668,
+     "T_derived": 0.8483333587646484,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9850000143051147,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.987500011920929,
+      "district": 0.40583333373069763,
+      "color": 0.07833333313465118,
+      "pet": 0.09000000357627869
+     },
+     "C_indep": 0.8629417717456818,
+     "acc_indep": 0.08416666835546494,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 466,
+       "accuracy": 0.4446564885496183
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 21,
+       "accuracy": 0.13815789473684212
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 4000,
+    "val": {
+     "A_train": 0.9908333420753479,
+     "A_held": 0.9941666722297668,
+     "T_derived": 0.8475000262260437,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9850000143051147,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.987500011920929,
+      "district": 0.4025000035762787,
+      "color": 0.07833333313465118,
+      "pet": 0.09000000357627869
+     },
+     "C_indep": 0.8625075221061707,
+     "acc_indep": 0.08416666835546494,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 462,
+       "accuracy": 0.44083969465648853
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 21,
+       "accuracy": 0.13815789473684212
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 4000,
+    "val": {
+     "A_train": 0.987500011920929,
+     "A_held": 0.9925000071525574,
+     "T_derived": 0.84333336353302,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9800000190734863,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9800000190734863,
+      "district": 0.3933333456516266,
+      "color": 0.07250000536441803,
+      "pet": 0.08749999850988388
+     },
+     "C_indep": 0.8610434532165527,
+     "acc_indep": 0.08000000193715096,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 455,
+       "accuracy": 0.43416030534351147
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 17,
+       "accuracy": 0.1118421052631579
+      }
+     }
+    }
+   }
+  ],
+  "ridge_city_job": [
+   {
+    "rho": 0.001,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9908333420753479,
+     "A_held": 0.9941666722297668,
+     "T_derived": 0.8483333587646484,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9850000143051147,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.987500011920929,
+      "district": 0.40583333373069763,
+      "color": 0.07833333313465118,
+      "pet": 0.09000000357627869
+     },
+     "C_indep": 0.8629449605941772,
+     "acc_indep": 0.08416666835546494,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 466,
+       "accuracy": 0.4446564885496183
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 21,
+       "accuracy": 0.13815789473684212
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.01,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.9908333420753479,
+     "A_held": 0.9941666722297668,
+     "T_derived": 0.8475000262260437,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9850000143051147,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.987500011920929,
+      "district": 0.4025000035762787,
+      "color": 0.07833333313465118,
+      "pet": 0.09000000357627869
+     },
+     "C_indep": 0.8625122606754303,
+     "acc_indep": 0.08416666835546494,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 462,
+       "accuracy": 0.44083969465648853
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 21,
+       "accuracy": 0.13815789473684212
+      }
+     }
+    }
+   },
+   {
+    "rho": 0.1,
+    "alpha": 0.0,
+    "k": 0,
+    "cost": 0,
+    "val": {
+     "A_train": 0.987500011920929,
+     "A_held": 0.9925000071525574,
+     "T_derived": 0.84333336353302,
+     "per_rel": {
+      "city": 1.0,
+      "job": 0.9800000190734863,
+      "food": 0.11666666716337204,
+      "country": 1.0,
+      "language": 1.0,
+      "sector": 0.9800000190734863,
+      "district": 0.3933333456516266,
+      "color": 0.07250000536441803,
+      "pet": 0.08749999850988388
+     },
+     "C_indep": 0.8610405325889587,
+     "acc_indep": 0.08000000193715096,
+     "district_pairs": {
+      "seen": {
+       "questions": 1048,
+       "correct": 455,
+       "accuracy": 0.43416030534351147
+      },
+      "unseen": {
+       "questions": 152,
+       "correct": 17,
+       "accuracy": 0.1118421052631579
+      }
+     }
+    }
+   }
+  ]
+ },
+ "structured": {
+  "frequency": {
+   "per_rel": {
+    "country": 1.0,
+    "language": 1.0,
+    "sector": 1.0,
+    "district": 0.86
+   },
+   "T_derived": 0.965,
+   "district_pairs": {
+    "seen": {
+     "entities": 256,
+     "correct": 256,
+     "accuracy": 1.0
+    },
+    "unseen": {
+     "entities": 44,
+     "correct": 2,
+     "accuracy": 0.045454545454545456
+    }
+   }
+  },
+  "retrieval": {
+   "per_rel": {
+    "country": 0.88,
+    "language": 0.8966666666666666,
+    "sector": 0.8133333333333334,
+    "district": 0.64
+   },
+   "T_derived": 0.8075,
+   "district_pairs": {
+    "seen": {
+     "entities": 256,
+     "correct": 188,
+     "accuracy": 0.734375
+    },
+    "unseen": {
+     "entities": 44,
+     "correct": 4,
+     "accuracy": 0.09090909090909091
+    }
+   }
+  }
+ },
+ "proximity": {
+  "rho": 0.001,
+  "mean_correct_probability": {
+   "city": 0.999968609392643,
+   "job": 0.9999727510213852,
+   "food": 0.9999873334765434
+  },
+  "relative_distance": 1.0955966702723804e-05
+ }
+}

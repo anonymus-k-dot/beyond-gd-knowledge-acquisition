@@ -1,0 +1,171 @@
+base ep5 loss 1.5316 train-acc 0.5142 (21s)
+base ep10 loss 0.1632 train-acc 0.9630 (26s)
+base ep15 loss 0.0252 train-acc 0.9970 (30s)
+base ep20 loss 0.0027 train-acc 1.0000 (35s)
+base ep25 loss 0.0001 train-acc 1.0000 (39s)
+base ep30 loss 0.0000 train-acc 1.0000 (44s)
+base ep35 loss 0.0000 train-acc 1.0000 (48s)
+base ep40 loss 0.0000 train-acc 1.0000 (53s)
+R_known base 1.0000
+K0 premise: rebuilt known entities acc 0.9973 {'city': 1.0, 'job': 1.0, 'food': 0.9775000214576721, 'country': 1.0, 'language': 1.0, 'sector': 1.0, 'district': 0.9983333349227905, 'color': 1.0, 'pet': 1.0}
+LPC rho=0.001 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.899
+LPC rho=0.001 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.899
+LPC rho=0.001 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.839 C_ind 0.901
+LPC rho=0.001 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.01 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.900
+LPC rho=0.01 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.900
+LPC rho=0.01 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.838 C_ind 0.902
+LPC rho=0.01 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.1 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+loaded base model
+R_known base 1.0000
+K0 premise: rebuilt known entities acc 0.9973 {'city': 1.0, 'job': 1.0, 'food': 0.9775000214576721, 'country': 1.0, 'language': 1.0, 'sector': 1.0, 'district': 0.9983333349227905, 'color': 1.0, 'pet': 1.0}
+LPC rho=0.001 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.899
+LPC rho=0.001 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.001 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.899
+LPC rho=0.001 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.839 C_ind 0.901
+LPC rho=0.001 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.900
+LPC rho=0.001 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.839 C_ind 0.900
+LPC rho=0.01 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.900
+LPC rho=0.01 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.838 C_ind 0.900
+LPC rho=0.01 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.838 C_ind 0.902
+LPC rho=0.01 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.01 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.838 C_ind 0.901
+LPC rho=0.1 a=0.5 k=0: val A_tr 0.996 A_he 0.996 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=1: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=3: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=10: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=0.5 k=30: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=0: val A_tr 0.996 A_he 0.996 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=1: val A_tr 0.999 A_he 0.999 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=3: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=10: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+LPC rho=0.1 a=1.0 k=30: val A_tr 1.000 A_he 1.000 T_der 0.835 C_ind 0.906
+ref acm: val {"A_train": 0.871, "A_held": 0.864, "T_derived": 0.792, "C_indep": 0.888, "acc_indep": 0.101, "drift_kl_mu": 14.321, "drift_flip_mu": 0.901, "drift_kl_init": 10.604, "drift_flip_init": 0.846}
+ref standard_init: val {"A_train": 0.04, "A_held": 0.04, "T_derived": 0.151, "C_indep": 0.918, "acc_indep": 0.107, "drift_kl_mu": 15.311, "drift_flip_mu": 0.907, "drift_kl_init": 0.0, "drift_flip_init": 0.0}
+ref mean_row: val {"A_train": 0.047, "A_held": 0.047, "T_derived": 0.127, "C_indep": 0.972, "acc_indep": 0.107, "drift_kl_mu": 0.0, "drift_flip_mu": 0.0, "drift_kl_init": 12.594, "drift_flip_init": 0.907}
+GDemb random lr=0.001 ep1: val A_tr 0.171 A_he 0.169 T_der 0.223 C_ind 0.918
+GDemb random lr=0.001 ep2: val A_tr 0.366 A_he 0.362 T_der 0.316 C_ind 0.917
+GDemb random lr=0.001 ep3: val A_tr 0.503 A_he 0.497 T_der 0.375 C_ind 0.916
+GDemb random lr=0.001 ep5: val A_tr 0.652 A_he 0.649 T_der 0.471 C_ind 0.920
+GDemb random lr=0.001 ep10: val A_tr 0.812 A_he 0.812 T_der 0.549 C_ind 0.923
+GDemb random lr=0.001 ep20: val A_tr 0.897 A_he 0.893 T_der 0.595 C_ind 0.921
+GDemb random lr=0.001 ep40: val A_tr 0.952 A_he 0.949 T_der 0.633 C_ind 0.916
+GDemb random lr=0.003 ep1: val A_tr 0.303 A_he 0.297 T_der 0.324 C_ind 0.912
+GDemb random lr=0.003 ep2: val A_tr 0.536 A_he 0.538 T_der 0.425 C_ind 0.919
+GDemb random lr=0.003 ep3: val A_tr 0.666 A_he 0.664 T_der 0.488 C_ind 0.919
+GDemb random lr=0.003 ep5: val A_tr 0.785 A_he 0.784 T_der 0.564 C_ind 0.917
+GDemb random lr=0.003 ep10: val A_tr 0.884 A_he 0.882 T_der 0.627 C_ind 0.913
+GDemb random lr=0.003 ep20: val A_tr 0.945 A_he 0.945 T_der 0.660 C_ind 0.915
+GDemb random lr=0.003 ep40: val A_tr 0.982 A_he 0.983 T_der 0.688 C_ind 0.913
+GDemb random lr=0.01 ep1: val A_tr 0.342 A_he 0.340 T_der 0.362 C_ind 0.908
+GDemb random lr=0.01 ep2: val A_tr 0.561 A_he 0.561 T_der 0.464 C_ind 0.904
+GDemb random lr=0.01 ep3: val A_tr 0.694 A_he 0.694 T_der 0.524 C_ind 0.908
+GDemb random lr=0.01 ep5: val A_tr 0.793 A_he 0.793 T_der 0.578 C_ind 0.906
+GDemb random lr=0.01 ep10: val A_tr 0.891 A_he 0.888 T_der 0.636 C_ind 0.905
+GDemb random lr=0.01 ep20: val A_tr 0.951 A_he 0.949 T_der 0.671 C_ind 0.905
+GDemb random lr=0.01 ep40: val A_tr 0.983 A_he 0.981 T_der 0.699 C_ind 0.905
+GDemb random lr=0.03 ep1: val A_tr 0.330 A_he 0.327 T_der 0.370 C_ind 0.897
+GDemb random lr=0.03 ep2: val A_tr 0.517 A_he 0.515 T_der 0.438 C_ind 0.894
+GDemb random lr=0.03 ep3: val A_tr 0.635 A_he 0.637 T_der 0.493 C_ind 0.893
+GDemb random lr=0.03 ep5: val A_tr 0.750 A_he 0.751 T_der 0.539 C_ind 0.896
+GDemb random lr=0.03 ep10: val A_tr 0.860 A_he 0.861 T_der 0.601 C_ind 0.897
+GDemb random lr=0.03 ep20: val A_tr 0.926 A_he 0.924 T_der 0.636 C_ind 0.896
+GDemb random lr=0.03 ep40: val A_tr 0.974 A_he 0.971 T_der 0.669 C_ind 0.898
+GDemb random lr=0.1 ep1: val A_tr 0.261 A_he 0.262 T_der 0.314 C_ind 0.883
+GDemb random lr=0.1 ep2: val A_tr 0.429 A_he 0.420 T_der 0.379 C_ind 0.888
+GDemb random lr=0.1 ep3: val A_tr 0.540 A_he 0.539 T_der 0.427 C_ind 0.893
+GDemb random lr=0.1 ep5: val A_tr 0.656 A_he 0.656 T_der 0.474 C_ind 0.894
+GDemb random lr=0.1 ep10: val A_tr 0.799 A_he 0.796 T_der 0.551 C_ind 0.890
+GDemb random lr=0.1 ep20: val A_tr 0.897 A_he 0.893 T_der 0.605 C_ind 0.893
+GDemb random lr=0.1 ep40: val A_tr 0.959 A_he 0.956 T_der 0.648 C_ind 0.895
+GDemb mean lr=0.001 ep1: val A_tr 0.314 A_he 0.309 T_der 0.355 C_ind 0.950
+GDemb mean lr=0.001 ep2: val A_tr 0.546 A_he 0.531 T_der 0.438 C_ind 0.945
+GDemb mean lr=0.001 ep3: val A_tr 0.663 A_he 0.657 T_der 0.504 C_ind 0.948
+GDemb mean lr=0.001 ep5: val A_tr 0.784 A_he 0.782 T_der 0.562 C_ind 0.946
+GDemb mean lr=0.001 ep10: val A_tr 0.889 A_he 0.883 T_der 0.603 C_ind 0.939
+GDemb mean lr=0.001 ep20: val A_tr 0.939 A_he 0.937 T_der 0.646 C_ind 0.939
+GDemb mean lr=0.001 ep40: val A_tr 0.975 A_he 0.973 T_der 0.679 C_ind 0.940
+GDemb mean lr=0.003 ep1: val A_tr 0.303 A_he 0.300 T_der 0.330 C_ind 0.927
+GDemb mean lr=0.003 ep2: val A_tr 0.516 A_he 0.511 T_der 0.423 C_ind 0.922
+GDemb mean lr=0.003 ep3: val A_tr 0.646 A_he 0.639 T_der 0.460 C_ind 0.916
+GDemb mean lr=0.003 ep5: val A_tr 0.778 A_he 0.773 T_der 0.538 C_ind 0.909
+GDemb mean lr=0.003 ep10: val A_tr 0.897 A_he 0.898 T_der 0.623 C_ind 0.906
+GDemb mean lr=0.003 ep20: val A_tr 0.961 A_he 0.962 T_der 0.659 C_ind 0.907
+GDemb mean lr=0.003 ep40: val A_tr 0.990 A_he 0.989 T_der 0.708 C_ind 0.911
+GDemb mean lr=0.01 ep1: val A_tr 0.261 A_he 0.266 T_der 0.312 C_ind 0.890
+GDemb mean lr=0.01 ep2: val A_tr 0.442 A_he 0.438 T_der 0.381 C_ind 0.894
+GDemb mean lr=0.01 ep3: val A_tr 0.587 A_he 0.586 T_der 0.431 C_ind 0.906
+GDemb mean lr=0.01 ep5: val A_tr 0.696 A_he 0.696 T_der 0.493 C_ind 0.901
+GDemb mean lr=0.01 ep10: val A_tr 0.846 A_he 0.847 T_der 0.587 C_ind 0.899
+GDemb mean lr=0.01 ep20: val A_tr 0.932 A_he 0.932 T_der 0.650 C_ind 0.902
+GDemb mean lr=0.01 ep40: val A_tr 0.978 A_he 0.978 T_der 0.688 C_ind 0.900
+GDemb mean lr=0.03 ep1: val A_tr 0.218 A_he 0.214 T_der 0.270 C_ind 0.891
+GDemb mean lr=0.03 ep2: val A_tr 0.342 A_he 0.347 T_der 0.329 C_ind 0.888
+GDemb mean lr=0.03 ep3: val A_tr 0.449 A_he 0.451 T_der 0.363 C_ind 0.894
+GDemb mean lr=0.03 ep5: val A_tr 0.607 A_he 0.608 T_der 0.435 C_ind 0.898
+GDemb mean lr=0.03 ep10: val A_tr 0.772 A_he 0.768 T_der 0.520 C_ind 0.899
+GDemb mean lr=0.03 ep20: val A_tr 0.887 A_he 0.888 T_der 0.594 C_ind 0.899
+GDemb mean lr=0.03 ep40: val A_tr 0.945 A_he 0.943 T_der 0.645 C_ind 0.899
+GDemb mean lr=0.1 ep1: val A_tr 0.156 A_he 0.156 T_der 0.244 C_ind 0.875
+GDemb mean lr=0.1 ep2: val A_tr 0.244 A_he 0.243 T_der 0.273 C_ind 0.877
+GDemb mean lr=0.1 ep3: val A_tr 0.307 A_he 0.313 T_der 0.299 C_ind 0.878
+GDemb mean lr=0.1 ep5: val A_tr 0.426 A_he 0.421 T_der 0.343 C_ind 0.883
+GDemb mean lr=0.1 ep10: val A_tr 0.612 A_he 0.610 T_der 0.419 C_ind 0.892
+GDemb mean lr=0.1 ep20: val A_tr 0.783 A_he 0.778 T_der 0.501 C_ind 0.898
+GDemb mean lr=0.1 ep40: val A_tr 0.899 A_he 0.897 T_der 0.575 C_ind 0.895
+GDall lr=3e-05 ep1: val A_tr 0.038 A_he 0.040 T_der 0.156 C_ind 0.923 R_known 1.000
+GDall lr=3e-05 ep2: val A_tr 0.038 A_he 0.034 T_der 0.157 C_ind 0.923 R_known 0.994
+GDall lr=3e-05 ep3: val A_tr 0.046 A_he 0.043 T_der 0.151 C_ind 0.914 R_known 0.981
+GDall lr=3e-05 ep5: val A_tr 0.056 A_he 0.054 T_der 0.153 C_ind 0.898 R_known 0.983
+GDall lr=3e-05 ep10: val A_tr 0.109 A_he 0.096 T_der 0.178 C_ind 0.893 R_known 0.998
+GDall lr=3e-05 ep20: val A_tr 0.264 A_he 0.209 T_der 0.225 C_ind 0.903 R_known 0.998
+GDall lr=0.0001 ep1: val A_tr 0.051 A_he 0.051 T_der 0.151 C_ind 0.912 R_known 0.946
+GDall lr=0.0001 ep2: val A_tr 0.069 A_he 0.061 T_der 0.159 C_ind 0.884 R_known 0.964
+GDall lr=0.0001 ep3: val A_tr 0.087 A_he 0.081 T_der 0.175 C_ind 0.880 R_known 0.986
+GDall lr=0.0001 ep5: val A_tr 0.132 A_he 0.118 T_der 0.194 C_ind 0.886 R_known 0.995
+GDall lr=0.0001 ep10: val A_tr 0.455 A_he 0.365 T_der 0.289 C_ind 0.900 R_known 0.997
+GDall lr=0.0001 ep20: val A_tr 0.982 A_he 0.703 T_der 0.374 C_ind 0.905 R_known 1.000
+GDall lr=0.0003 ep1: val A_tr 0.081 A_he 0.071 T_der 0.185 C_ind 0.844 R_known 0.909
+GDall lr=0.0003 ep2: val A_tr 0.133 A_he 0.121 T_der 0.217 C_ind 0.874 R_known 0.981
+GDall lr=0.0003 ep3: val A_tr 0.227 A_he 0.219 T_der 0.270 C_ind 0.876 R_known 0.993
+GDall lr=0.0003 ep5: val A_tr 0.591 A_he 0.527 T_der 0.390 C_ind 0.883 R_known 0.996
+GDall lr=0.0003 ep10: val A_tr 0.984 A_he 0.896 T_der 0.514 C_ind 0.882 R_known 0.999
+GDall lr=0.0003 ep20: val A_tr 0.996 A_he 0.968 T_der 0.570 C_ind 0.884 R_known 1.000
+GDall lr=0.001 ep1: val A_tr 0.140 A_he 0.141 T_der 0.244 C_ind 0.869 R_known 0.851
+GDall lr=0.001 ep2: val A_tr 0.524 A_he 0.501 T_der 0.435 C_ind 0.843 R_known 0.966
+GDall lr=0.001 ep3: val A_tr 0.837 A_he 0.791 T_der 0.565 C_ind 0.828 R_known 0.968
+GDall lr=0.001 ep5: val A_tr 0.972 A_he 0.946 T_der 0.668 C_ind 0.835 R_known 0.965
+GDall lr=0.001 ep10: val A_tr 0.994 A_he 0.979 T_der 0.717 C_ind 0.819 R_known 0.966
+GDall lr=0.001 ep20: val A_tr 0.995 A_he 0.994 T_der 0.727 C_ind 0.811 R_known 0.984
+done

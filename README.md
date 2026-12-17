@@ -26,8 +26,9 @@ docs/          numbered design + results docs; each opens with a status line
   02_consolidated_reading.md       Exp-1 on toy GPT: CR, SQC, retro-plasticity, WTC
   03_wtc_pretrained_validation.md  Exp-2: WTC vs GD on Qwen2.5-0.5B (failed gates)
   04_first_principles_mechanism.md Exp-3: ARR (dropped), CFU v0/v1/v2-pe (mixed)
-  05_population_conditioning.md    Exp-5/5b: LPC (dev only; test runs aborted)
+  05_population_conditioning.md    Exp-5/5b: LPC original protocol and dev results
   06_trajectory_stitching.md       Exp-4: Trajectory Stitching (code only, no results)
+  07_lpc_stress.md                Exp-5b: stress protocol, controls and evidence
 src/infra/model.py      small decoder-only transformer with RoPE and access to internals (toy GPT)
 src/lalgo/              the mechanisms
   consolidation.py      Consolidated Reading closed-form write             (docs/02)
@@ -93,12 +94,13 @@ Positional arguments: `SEED` and `N`, where N is the number of new people (or a 
 | `analyze_cfu.py` | — | 04 §10–§13 | `cfu_criteria_summary.json` |
 | `exp4_stitch_dev.py` | `--seed --rounds` | 06 | stdout only (nothing was saved) |
 | `exp5_lpc.py` | `--seed` | 05 §4 | `results/exp5/seed*.{json,log}` |
-| `exp5b_lpc_stress.py` | `--seed` | 05 §4b | `results/exp5b/` |
-| `analyze_exp5.py`, `analyze_exp5b.py` | — | 05 | gate tables |
+| `run_exp5b.py` (uses `exp5b_lpc_stress.py`) | `--seed` | 05 §4b, 07 | `results/exp5b/step1/seed*.{json,log}` |
+| `exp5b_controls.py` | `--seed` | 07 | `results/exp5b/step1/controls*.json` |
+| `analyze_exp5.py`, `analyze_exp5b.py` | — | 05, 07 | main and stress tables respectively |
 | `run_main_chain*.sh`, `run_cfu_chain.sh`, `run_after_chain2.sh` | — | 03, 04 | the recorded chains |
 
 ## Conventions
 
-- Seeds: 0 = development. Fresh seeds are used for tests and are never reused (seeds 0–3 used by Exp-2/3; 99 = LPC dev; 100/101 and 200/201 reserved for LPC tests).
+- Use fresh test seeds. Exp-2/3 used seeds 0–3. LPC uses 99 for development, 100–102 for the main study, and 200–201 for the [stress study](docs/07_lpc_stress.md). Run `python experiments/analyze_exp5b.py` from the root to inspect the archived stress results without a GPU. Treat 200–201 as used for future studies.
 - Pre-registrations live inside the docs. Amendments are dated and placed before the results they could affect. Results are appended; nothing above them is edited.
-- Compute is counted as analytic FLOPs for every pass actually run, including generation of self-QA data (docs/03 §2). Wall-clock is secondary because the GPU was shared.
+- Exp-2 uses analytic FLOPs including generation of self-QA data (docs/03 §2). LPC uses prompt forward equivalents (docs/05 §4 and docs/07). Wall-clock is secondary because the GPU was shared.

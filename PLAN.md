@@ -24,7 +24,7 @@
 
 ---
 
-## 2. Status at a glance (as of 2026-11-28)
+## 2. Status at a glance (as of 2026-12-17)
 
 | # | Line of work | Doc | Status | Verdict |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@
 | 3 | WTC on Qwen2.5-0.5B, compute-matched | `docs/03` | Done (n=300 phase stopped once settled) | **Failed** its pre-registered gates; stopped |
 | 4 | ARR, then Conjunctive Fact Units (CFU v0, v1, v2-pe) | `docs/04` | Done | ARR dropped (overlaps Transmuting). CFU v2-pe **mixed**: ~11× cheaper than GD, keeps real facts, but ceiling 0.79–0.90, 76% off-topic leakage, fails K3 |
 | 5a | Trajectory Stitching (gradient-free MLP training by peer trajectories) | `docs/06` | Code only, dev probe; **no results saved** | None |
-| 5b | Learning by Population Conditioning (LPC) | `docs/05` | Dev seed 99 done. Test seeds 100/101 and stress seeds 200/201 **started and aborted** during base-model training | **No verdict.** Dev already showed G2 cannot pass and G3 fails |
+| 5b | Learning by Population Conditioning (LPC) | `docs/05`, [stress results](docs/07_lpc_stress.md) | Dev 99 and stress 200/201 complete. Main 100 interrupted, 101–102 unrun. | Both stress seeds pass S1–S3. Taught accuracy 100%, district on unseen pairs 7–14%. No main verdict. |
 | 6 | Echo-discounted learning (EDL / LOOP-α), separate repo | `new allgooooo/` | Done; generality phase halted | **Positive in one regime**: 1.5× (30% data), 3–4× (20%), ≥6× (15%) faster grokking than tuned SGD+label smoothing, fresh seeds. No gain on clean MNIST, harmful with label noise, diverges with Adam, untested on transformers |
 
 Nothing is currently running.
@@ -73,6 +73,9 @@ Nothing is currently running.
 | 2026-10-22 | EDL generality phase (MNIST, untied MLP, transformer) halted by the owner. Reason not recorded. Repo pushed to GitHub (`anonymus-k-dot/echo-discounted-learning`) | — | `new allgooooo/blog/...` "Why the work stopped" |
 | 2026-11-28 | Outer folder put under git and pushed to `anonymus-k-dot/beyond-gd-knowledge-acquisition` | Handover | `README.md`, §6 |
 | 2026-11-28 | Handover audit: added `README.md`, this `PLAN.md`, `docs/06`, status notes on `docs/00` and `docs/05` | Owner asked that everything needed for handover be in files | this file |
+| 2026-12-17 | Owner requested step 1. Resume Exp-5b only, fix stress scoring and compare to retrieval, statistics and label-only ridge. Use 200/201, preserve the archived runner and earlier logs. | Test whether LPC transfers to new combinations with limited evidence | [Protocol and results](docs/07_lpc_stress.md) |
+| 2026-12-17 | After seed 200 finished, add an explanatory check of known-label probabilities before running controls. | Quantify how much information separates model behavior vectors from labels. No change to gates or selection. | [Exp-5b](docs/07_lpc_stress.md) |
+| 2026-12-17 | Completed both stress worlds. Use label ridge as the simpler comparison in future work. | Refined ridge matched selected LPC on taught and derived accuracy without 6,000 known-entity probes per world. Neither showed convincing district transfer to unseen pairs. | [Evidence](docs/07_lpc_stress.md#what-the-controls-reveal) |
 
 ---
 
@@ -80,7 +83,7 @@ Nothing is currently running.
 
 None of these is approved. Each needs the owner's go-ahead and a fresh pre-registration.
 
-1. **LPC (docs/05).** Either run test seeds 100/101 and stress seeds 200/201 as pre-registered (`experiments/exp5_lpc.py`, `exp5b_lpc_stress.py`, frozen hashes in `results/exp5/frozen_hashes.txt`), or close the line. The dev seed already showed that G2 cannot pass (gate flaw, kept as written) and G3 fails, so the pre-registered verdict can no longer be a full pass. Check the hashes before running: if code changed, the runs are not the pre-registered ones.
+1. **LPC (docs/05 and 07).** Stress seeds 200/201 are used. The main study remains separate. Its development outcome cannot decide its three test seeds. For any follow-up, isolate the ability to use a new combination from the ability to write an entity. Compare with label ridge and a reader with access to the true inputs.
 2. **CFU v3 (docs/04 §14).** Needs a calibrated "no learned relation" option (to fix the 76% leakage) and multi-token answers. Seeds 0–3 are used up.
 3. **EDL (new allgooooo).** Open questions, all listed in the blog's final sections:
    - Does it help any transformer? Plain SGD could not train the LayerNorm-free one, and EDL needs an optimizer that is linear in the gradient; a frozen-preconditioner optimizer is the proposed route.
@@ -95,7 +98,6 @@ None of these is approved. Each needs the owner's go-ahead and a fresh pre-regis
 
 - Since 2026-11-28 the outer folder is the git repo `anonymus-k-dot/beyond-gd-knowledge-acquisition`. `new allgooooo/` is git-ignored here because it is its own repo. `.gitattributes` sets `* -text` so files are stored byte-for-byte; this keeps `results/exp5/frozen_hashes.txt` valid, because those hashes were computed on CRLF files.
 - One crash log (`results/exp2/cfu_ptr_pe_seed3_n1000.err`) had the local Windows user path redacted to `C:\Users\<user>` before publishing.
-- `experiments/analyze_exp5b.py`: its docstring says `results/exp5/`, but the code reads `results/exp5b/`. The code is right; the docstring is a copy-paste error.
 - `src/lalgo/cfu.py` contains a non-UTF-8 byte (`0xA7`, a `§` saved in a legacy codepage). Python still imports it on this machine. Editors and other platforms may complain.
 - Large checkpoints (`*.pt`, e.g. `results/exp5/base_seed99.pt`, 27 MB) are kept beside the results. They can be regenerated.
 - The folder name `new allgooooo` is a placeholder. Renaming it would break no code, but would break the paths in this file and in `README.md`.

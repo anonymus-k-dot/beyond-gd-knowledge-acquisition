@@ -1,83 +1,116 @@
-"""Apply the pre-registered gates of docs/05 §4 to results/exp5/seed*.json."""
-import json, os, sys
+"""Score the original Exp-5b predictions in docs/05 §4b. See also docs/07."""
+import argparse
+import json
+import os
+from pathlib import Path
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "results", "exp5b")
+if __package__:
+    from .analyze_exp5 import pick, cost_to_reach
+else:
+    from analyze_exp5 import pick, cost_to_reach
 
-
-def pick(rows):
-    """Selection rule: max validation held-out-wording accuracy; ties -> cheaper."""
-    return max(rows, key=lambda r: (round(r["val"]["A_held"], 6), -r["cost"]))
-
-
-def cost_to_reach(curve, target, a0):
-    """Interpolated compute for a GD curve to reach test A_train >= target (None if never)."""
-    prev_c, prev_a = 0, a0
-    for r in curve:
-        a = r["test"]["A_train"]
-        if a >= target:
-            if a == prev_a:
-                return r["cost"]
-            return prev_c + (r["cost"] - prev_c) * (target - prev_a) / (a - prev_a)
-        prev_c, prev_a = r["cost"], a
-    return None
+DEFAULT_OUT = Path(__file__).resolve().parents[1] / "results" / "exp5b" / "step1"
+OUT = Path(os.environ.get("EXP5B_OUT", DEFAULT_OUT))
+SEEDS = (200, 201)
 
 
-def short(m):
-    keys = ("A_train", "A_held", "T_derived", "C_indep", "acc_indep",
-            "drift_kl_mu", "drift_flip_mu", "drift_kl_init", "drift_flip_init")
-    return {k: round(m[k], 3) for k in keys if k in m}
+def evaluate_predictions(k0, lpc, acm, gd_cost):
+    m = lpc["test"]
+    # Inputs are float32 ratios of integer counts. Remove round-off at the cutoffs.
+    gap = round(m["A_train"] - acm["test"]["A_train"], 6)
+    return {
+        "S1": 0.60 <= k0 < 1.0,
+        "S2": m["A_train"] >= 0.80 and m["A_held"] >= 0.75,
+        "S3": gap >= 0.05,
+        "S4": None if gd_cost is None else gd_cost >= 4 * lpc["cost"],
+        "S5_district": m["per_rel"]["district"],
+    }
 
 
-def analyze(seed):
-    d = json.load(open(os.path.join(OUT, f"seed{seed}.json")))
-    lpc, gde, gda = pick(d["lpc"]), pick(d["gd_emb"]), pick(d["gd_all"])
-    L, E, A = lpc["test"], gde["test"], gda["test"]
-    out = dict(seed=seed, K0=d["K0"]["acc"],
-               lpc_cfg=dict(rho=lpc["rho"], alpha=lpc["alpha"], k=lpc["k"], cost=lpc["cost"]),
-               gde_cfg=dict(init=gde["init"], lr=gde["lr"], epoch=gde["epoch"], cost=gde["cost"]),
-               gda_cfg=dict(lr=gda["lr"], epoch=gda["epoch"], cost=gda["cost"], R_known=gda["R_known"]),
-               LPC=short(L), GD_emb=short(E), GD_all=short(A),
-               refs={k: short(v["test"]) for k, v in d["refs"].items()},
-               R_known_base=d["R_known_base"], R_known_lpc=d["lpc_R_known_last"])
+def summarize(data):
+    selected = {method: pick(data[method]) for method in ("lpc", "gd_emb", "gd_all")}
+    selected["lpc_one_shot"] = pick([x for x in data["lpc"] if x["k"] == 0])
+    selected["acm"] = data["refs"]["acm"]
+    lpc, gd = selected["lpc"], selected["gd_emb"]
+    curve = sorted((x for x in data["gd_emb"] if x["init"] == gd["init"] and x["lr"] == gd["lr"]),
+                   key=lambda x: x["epoch"])
+    ref = "standard_init" if gd["init"] == "random" else "mean_row"
+    a0 = data["refs"][ref]["test"]["A_train"]
+    target = lpc["test"]["A_train"]
+    need = 0 if a0 >= target else cost_to_reach(curve, target, a0)
+    k0 = data["K0"]["acc"]
+    return {
+        "seed": data["seed"], "K0": k0,
+        "predictions": evaluate_predictions(k0, lpc, selected["acm"], need),
+        "gd_cost_to_target": need,
+        "gd_cost_ratio": None if need is None else need / lpc["cost"],
+        "gd_max_cost": curve[-1]["cost"],
+        "gd_grid_covers_4x": curve[-1]["cost"] >= 4 * lpc["cost"],
+        "selected": selected,
+    }
 
-    curve = [r for r in d["gd_emb"] if r["init"] == gde["init"] and r["lr"] == gde["lr"]]
-    a0 = d["refs"]["standard_init" if gde["init"] == "random" else "mean_row"]["test"]["A_train"]
-    need = cost_to_reach(curve, L["A_train"], a0)
-    matched = next((r for r in curve if r["val"]["A_held"] >= lpc["val"]["A_held"]), None)
-    out["matched_gd_emb"] = None if matched is None else dict(epoch=matched["epoch"], **short(matched["test"]))
-    out["gd_emb_cost_to_lpc_A_train"] = need
 
-    g = {}
-    g["K0"] = d["K0"]["acc"] >= 0.80
-    g["G1"] = L["A_train"] >= 0.90 and L["A_held"] >= 0.85
-    g["G2"] = L["T_derived"] >= max(E["T_derived"], A["T_derived"]) + 0.10
-    g["G3"] = L["C_indep"] <= 0.5 * min(E["C_indep"], A["C_indep"])
-    g["G4"] = L["A_held"] >= E["A_held"] - 0.03
-    g["G5"] = need is None or lpc["cost"] <= 0.25 * need
-    g["G6"] = d["lpc_rows_identical_known"] and d["lpc_R_known_last"] == d["R_known_base"]
-    out["gates"] = g
-    out["advantage"] = g["K0"] and g["G1"] and g["G4"] and (g["G2"] or g["G3"])
-    out["learns"] = g["K0"] and g["G1"]
-    return out
+def verdict(results):
+    if sorted(row["seed"] for row in results) != list(SEEDS):
+        return "incomplete"
+    return "stop" if all(not r["predictions"]["S2"] for r in results) else "stop rule not triggered"
+
+
+def display(name, m, cost="-"):
+    def group(key):
+        acc = m.get("district_pairs", {}).get(key, {}).get("accuracy")
+        return f"{acc:7.3f}" if acc is not None else "      -"
+
+    def accuracy(key):
+        return f"{m[key]:7.3f}" if key in m else "      -"
+
+    print(f"{name:21s} {accuracy('A_train')} {accuracy('A_held')} {accuracy('T_derived')}"
+          f" {m['per_rel']['district']:8.3f} {group('seen')} {group('unseen')} {cost:>9}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("seeds", type=int, nargs="*", default=list(SEEDS))
+    parser.add_argument("--directory", type=Path, default=OUT)
+    args = parser.parse_args()
+    rows = []
+    for seed in dict.fromkeys(args.seeds):
+        if seed not in SEEDS:
+            parser.error("Expected stress seeds 200 and 201")
+        path = args.directory / f"seed{seed}.json"
+        if not path.exists():
+            print(f"Pending seed {seed}")
+            continue
+        data = json.loads(path.read_text())
+        if data["seed"] != seed:
+            raise ValueError(f"Mismatched seed for {path}")
+        row = summarize(data)
+        rows.append(row)
+        print(f"Seed {seed}  K0 {row['K0']:.4f}")
+        for key, value in row["predictions"].items():
+            print(f"  {key}  {value if value is not None else 'unmeasured'}")
+        if row["gd_cost_to_target"] is None:
+            print(f"GD-emb target unreached at {row['gd_max_cost']}  covers 4x {row['gd_grid_covers_4x']}")
+        else:
+            print(f"GD-emb cost to target {row['gd_cost_to_target']:.1f}  ratio {row['gd_cost_ratio']:.2f}")
+        methods = row["selected"]
+        structured = {}
+        controls = args.directory / f"controls{seed}.json"
+        if controls.exists():
+            extra = json.loads(controls.read_text())
+            if extra["seed"] != seed:
+                raise ValueError(f"Mismatched seed for {controls}")
+            methods.update(extra["selected"])
+            structured = extra["structured"]
+        print("Method                 Taught    Held Derived District    Seen  Unseen  Fwd-eq.")
+        for name, entry in methods.items():
+            display(name, entry["test"], entry.get("cost", "-"))
+        for name, metrics in structured.items():
+            display(name, metrics)
+        if structured:
+            print("Exploratory probe", extra["proximity"])
+    print("S2 decision", verdict(rows))
 
 
 if __name__ == "__main__":
-    seeds = [int(s) for s in sys.argv[1:]] or [100, 101, 102]
-    res = [analyze(s) for s in seeds if os.path.exists(os.path.join(OUT, f"seed{s}.json"))]
-    for r in res:
-        print(json.dumps(r, indent=1))
-    if res:
-        n = len(res)
-        adv = sum(r["advantage"] for r in res)
-        learns = sum(r["learns"] for r in res)
-        any_adv = sum(r["gates"]["G2"] or r["gates"]["G3"] for r in res)
-        if adv >= 2:
-            verdict = "WORKING MECHANISM WITH ADVANTAGE over GD on the same parameters"
-        elif learns >= 2 and any_adv < 2:
-            verdict = "LEARNS, NO ADVANTAGE"
-        elif learns < 2:
-            verdict = "FAILS"
-        else:
-            verdict = "MIXED (learns; advantage gates split)"
-        print(f"\nseeds={n} advantage={adv} learns={learns} -> {verdict}")
+    main()
